@@ -1,7 +1,7 @@
 {
   "site_name": "SportSlot",
   "tagline": "Data-driven football predictions for Kenyan punters",
-  "base_url": "https://www.example.com",
+  "base_url": "https://sportslot-xz63.onrender.com",
   "timezone": "Africa/Nairobi",
   "days_ahead": 2,
   "competitions": ["PL", "ELC", "PD", "SA", "BL1", "FL1", "DED", "PPL", "CL", "BSA"],
