@@ -1,0 +1,4 @@
+data/demo_predictions.json
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    runtime: static
+    name: sportslot
+    buildCommand: echo "site is prebuilt by GitHub Actions"
+    staticPublishPath: ./dist
+    autoDeploy: true
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=600

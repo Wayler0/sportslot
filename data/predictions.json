@@ -1,0 +1,247 @@
+{
+ "558502": {
+  "away": "AS Roma",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "Bologna FC 1909",
+  "likely_score": [
+   0,
+   1
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1933,
+   "1X": 0.4154,
+   "2": 0.5846,
+   "BTTS_N": 0.4687,
+   "BTTS_Y": 0.5313,
+   "O25": 0.547,
+   "U25": 0.453,
+   "X": 0.2221,
+   "X2": 0.8067
+  },
+  "slug": "bologna-fc-1909-vs-as-roma-prediction-2026-12-04",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5846
+  },
+  "utc": "2026-12-04T19:45:00Z",
+  "xg": [
+   0.98,
+   1.89
+  ]
+ },
+ "558812": {
+  "away": "FC Groningen",
+  "comp_code": "DED",
+  "comp_name": "Eredivisie",
+  "ft": null,
+  "home": "Telstar 1963",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3912,
+   "1X": 0.601,
+   "2": 0.399,
+   "BTTS_N": 0.2638,
+   "BTTS_Y": 0.7362,
+   "O25": 0.7475,
+   "U25": 0.2525,
+   "X": 0.2098,
+   "X2": 0.6088
+  },
+  "slug": "telstar-1963-vs-fc-groningen-prediction-2026-12-04",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.7475
+  },
+  "utc": "2026-12-04T19:00:00Z",
+  "xg": [
+   1.94,
+   1.96
+  ]
+ },
+ "559609": {
+  "away": "Paris Saint-Germain FC",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "Toulouse FC",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2978,
+   "1X": 0.5351,
+   "2": 0.4649,
+   "BTTS_N": 0.4009,
+   "BTTS_Y": 0.5991,
+   "O25": 0.5815,
+   "U25": 0.4185,
+   "X": 0.2373,
+   "X2": 0.7022
+  },
+  "slug": "toulouse-fc-vs-paris-saint-germain-fc-prediction-2026-12-04",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5815
+  },
+  "utc": "2026-12-04T19:45:00Z",
+  "xg": [
+   1.32,
+   1.7
+  ]
+ },
+ "561979": {
+  "away": "West Ham United FC",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Sheffield United FC",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4249,
+   "1X": 0.6594,
+   "2": 0.3406,
+   "BTTS_N": 0.3702,
+   "BTTS_Y": 0.6298,
+   "O25": 0.6134,
+   "U25": 0.3866,
+   "X": 0.2344,
+   "X2": 0.5751
+  },
+  "slug": "sheffield-united-fc-vs-west-ham-united-fc-prediction-2026-12-04",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6134
+  },
+  "utc": "2026-12-04T20:00:00Z",
+  "xg": [
+   1.68,
+   1.49
+  ]
+ },
+ "564770": {
+  "away": "RCD Espanyol de Barcelona",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Deportivo Alav\u00e9s",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4431,
+   "1X": 0.7383,
+   "2": 0.2617,
+   "BTTS_N": 0.5937,
+   "BTTS_Y": 0.4063,
+   "O25": 0.3443,
+   "U25": 0.6557,
+   "X": 0.2951,
+   "X2": 0.5569
+  },
+  "slug": "deportivo-alav-s-vs-rcd-espanyol-de-barcelona-prediction-2026-12-04",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6557
+  },
+  "utc": "2026-12-04T20:00:00Z",
+  "xg": [
+   1.22,
+   0.86
+  ]
+ },
+ "565882": {
+  "away": "SC Paderborn 07",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "FC Bayern M\u00fcnchen",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7469,
+   "1X": 0.902,
+   "2": 0.098,
+   "BTTS_N": 0.4907,
+   "BTTS_Y": 0.5093,
+   "O25": 0.6468,
+   "U25": 0.3532,
+   "X": 0.1551,
+   "X2": 0.2531
+  },
+  "slug": "fc-bayern-m-nchen-vs-sc-paderborn-07-prediction-2026-12-04",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7469
+  },
+  "utc": "2026-12-04T19:30:00Z",
+  "xg": [
+   2.53,
+   0.81
+  ]
+ },
+ "567365": {
+  "away": "CS Mar\u00edtimo",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Sporting Clube de Portugal",
+  "likely_score": [
+   3,
+   0
+  ],
+  "made_at": "2026-12-03T21:46:07Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.8405,
+   "1X": 0.9451,
+   "2": 0.0549,
+   "BTTS_N": 0.5055,
+   "BTTS_Y": 0.4945,
+   "O25": 0.7404,
+   "U25": 0.2596,
+   "X": 0.1046,
+   "X2": 0.1595
+  },
+  "slug": "sporting-clube-de-portugal-vs-cs-mar-timo-prediction-2026-12-04",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.8405
+  },
+  "utc": "2026-12-04T20:15:00Z",
+  "xg": [
+   3.14,
+   0.73
+  ]
+ }
+}
