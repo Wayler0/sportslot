@@ -46,3 +46,14 @@ site is live with a few weeks of results. Use only BCLB-licensed operators for K
 - 18+ notice and responsible gambling page on every page.
 - No "guaranteed", "sure" or "fixed" claims. Losing tips stay on the results page.
 - Affiliate links are marked `rel="sponsored"` and disclosed.
+
+## Social media images of your picks
+
+```sh
+python3 generator/post.py              # numbered list of upcoming tips
+python3 generator/post.py 2 3 7        # feed post, 1080x1350 (Instagram, Facebook, X)
+python3 generator/post.py 2 3 7 --story  # 1080x1920 (WhatsApp status, Instagram/TikTok story)
+python3 generator/post.py all          # every upcoming tip, max 8
+```
+
+Images land in `posts/` (not committed). Run `git pull` first so you pick from the latest tips.

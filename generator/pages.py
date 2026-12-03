@@ -396,6 +396,14 @@ guarantee a football result. Don't pay them.</p>"""
         return self.layout("/responsible-gambling/", f"Responsible Gambling | {self.cfg['site_name']}",
                            "Responsible gambling advice and help for bettors in Kenya.", body)
 
+    def vip_soon(self):
+        body = """<h1>VIP Tips: coming soon</h1>
+<p class="lead">We're building up a public track record first. Meanwhile every tip is free on the home page.</p>
+<p><a class="btn" href="/">See today's free tips</a> <a class="btn alt" href="/results/">Check our results</a></p>"""
+        html = self.layout("/vip/", f"VIP Tips Coming Soon | {self.cfg['site_name']}", "VIP tips coming soon.", body)
+        self.urls.remove("/vip/")
+        return html.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
+
     def not_found(self):
         body = """<h1>Page not found</h1>
 <p class="lead">That page doesn't exist, or the match has been removed.</p>
@@ -406,8 +414,8 @@ guarantee a football result. Don't pay them.</p>"""
         (dist / "style.css").write_text(CSS.strip())
         self.write(dist, "/", self.home(preds))
         self.write(dist, "/results/", self.results(preds))
-        if self.vip_ready:  # no half-configured payment page on the live site
-            self.write(dist, "/vip/", self.vip(preds))
+        # Always write /vip/ (the host keeps old files), but never with placeholder payment details.
+        self.write(dist, "/vip/", self.vip(preds) if self.vip_ready else self.vip_soon())
         self.write(dist, "/about/", self.about())
         self.write(dist, "/responsible-gambling/", self.responsible())
         for p in preds:
