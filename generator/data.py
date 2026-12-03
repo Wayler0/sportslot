@@ -55,6 +55,8 @@ class FootballData:
             "comp_name": m["competition"]["name"],
             "home": m["homeTeam"]["name"],
             "away": m["awayTeam"]["name"],
+            "home_short": m["homeTeam"].get("shortName") or m["homeTeam"]["name"],
+            "away_short": m["awayTeam"].get("shortName") or m["awayTeam"]["name"],
             "ft": [m["score"]["fullTime"]["home"], m["score"]["fullTime"]["away"]],
         } for m in data.get("matches", []) if m["homeTeam"].get("name") and m["awayTeam"].get("name")]
 

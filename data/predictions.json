@@ -1,15 +1,17 @@
 {
  "558502": {
   "away": "AS Roma",
+  "away_short": "Roma",
   "comp_code": "SA",
   "comp_name": "Serie A",
   "ft": null,
   "home": "Bologna FC 1909",
+  "home_short": "Bologna",
   "likely_score": [
    0,
    1
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1933,
@@ -36,15 +38,17 @@
  },
  "558812": {
   "away": "FC Groningen",
+  "away_short": "Groningen",
   "comp_code": "DED",
   "comp_name": "Eredivisie",
   "ft": null,
   "home": "Telstar 1963",
+  "home_short": "Telstar",
   "likely_score": [
    1,
    1
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3912,
@@ -71,15 +75,17 @@
  },
  "559609": {
   "away": "Paris Saint-Germain FC",
+  "away_short": "PSG",
   "comp_code": "FL1",
   "comp_name": "Ligue 1",
   "ft": null,
   "home": "Toulouse FC",
+  "home_short": "Toulouse",
   "likely_score": [
    1,
    1
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2978,
@@ -106,15 +112,17 @@
  },
  "561979": {
   "away": "West Ham United FC",
+  "away_short": "West Ham",
   "comp_code": "ELC",
   "comp_name": "Championship",
   "ft": null,
   "home": "Sheffield United FC",
+  "home_short": "Sheffield Utd",
   "likely_score": [
    1,
    1
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4249,
@@ -141,15 +149,17 @@
  },
  "564770": {
   "away": "RCD Espanyol de Barcelona",
+  "away_short": "Espanyol",
   "comp_code": "PD",
   "comp_name": "Primera Division",
   "ft": null,
   "home": "Deportivo Alav\u00e9s",
+  "home_short": "Alav\u00e9s",
   "likely_score": [
    1,
    0
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4431,
@@ -176,15 +186,17 @@
  },
  "565882": {
   "away": "SC Paderborn 07",
+  "away_short": "SC Paderborn",
   "comp_code": "BL1",
   "comp_name": "Bundesliga",
   "ft": null,
   "home": "FC Bayern M\u00fcnchen",
+  "home_short": "Bayern",
   "likely_score": [
    2,
    0
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7469,
@@ -211,15 +223,17 @@
  },
  "567365": {
   "away": "CS Mar\u00edtimo",
+  "away_short": "Mar\u00edtimo",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
   "ft": null,
   "home": "Sporting Clube de Portugal",
+  "home_short": "Sporting CP",
   "likely_score": [
    3,
    0
   ],
-  "made_at": "2026-12-03T21:52:26Z",
+  "made_at": "2026-12-03T21:57:25Z",
   "outcome": "pending",
   "probs": {
    "1": 0.8405,

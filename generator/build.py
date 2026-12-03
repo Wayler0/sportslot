@@ -42,6 +42,7 @@ def update_history(history, matches, tables, tz):
             strengths, avgs = model.team_strengths(*tables[m["comp_code"]])
             pred = model.predict(m["home"], m["away"], strengths, avgs)
             history[key] = {**{k: m[k] for k in ("utc", "comp_code", "comp_name", "home", "away")},
+                            "home_short": m.get("home_short"), "away_short": m.get("away_short"),
                             "slug": match_slug(m, tz), **pred,
                             "made_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                             "outcome": "pending", "ft": None}

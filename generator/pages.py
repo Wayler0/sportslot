@@ -1,4 +1,5 @@
 """HTML rendering for every page of the site."""
+import hashlib
 import json
 from collections import OrderedDict
 from datetime import datetime, timedelta, timezone
@@ -15,7 +16,7 @@ radial-gradient(900px 400px at -10% 10%,#0f3d6e 0,transparent 60%),var(--bg);bac
 a{color:var(--cyan)}
 header{background:var(--grad);box-shadow:0 4px 24px rgba(255,46,136,.35)}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
-.nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 0}
+.nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
 .brand{font-weight:900;font-size:1.55rem;color:#fff;text-decoration:none;margin-right:auto;letter-spacing:-.02em;font-style:italic}
 .brand span{color:var(--bg);background:var(--green);padding:0 8px;margin-left:3px;border-radius:6px;font-style:normal}
 .nav a.l{color:#fff;text-decoration:none;font-weight:600;opacity:.9}.nav a.l:hover{opacity:1;text-decoration:underline}
@@ -54,7 +55,43 @@ td.t{white-space:nowrap;color:var(--cyan);font-weight:700}
 .big{font-size:1.6rem;font-weight:900;color:var(--green)}
 .note{font-size:.85rem;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem}
-@media(max-width:600px){h1{font-size:1.35rem}th,td{padding:8px}.hide-s{display:none}}
+.links{display:flex;gap:18px}
+.card.tg{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.card.tg .btn{margin-top:0}
+@media(max-width:640px){
+body{font-size:15px}
+.wrap{padding:0 14px}
+.nav{gap:8px 12px;padding-top:10px;padding-bottom:0}
+.brand{font-size:1.3rem}
+.links{order:3;width:100%;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px 8px}
+.links::-webkit-scrollbar{display:none}
+.links a.l{white-space:nowrap;font-size:.9rem;padding:5px 11px;border-radius:20px;background:rgba(0,0,0,.18);text-decoration:none!important}
+main{padding:18px 0 32px}
+h1{font-size:1.4rem}
+h2{font-size:.85rem;margin:1.5em 0 .6em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{min-width:0;padding:9px 10px}
+.stat b{font-size:1.25rem}.stat small{font-size:.7rem;line-height:1.3;display:block}
+table.tips,table.tips tbody{display:block}
+table.tips tr:first-child{display:none}
+table.tips tr{display:grid;grid-template-columns:46px 1fr auto;column-gap:10px;row-gap:2px;padding:11px 12px;border-bottom:1px solid var(--line)}
+table.tips tr:last-child{border-bottom:0}
+table.tips td{padding:0;border:0}
+table.tips td:nth-child(1){grid-column:1;grid-row:1/span 2;font-size:.9rem}
+table.tips td:nth-child(2){grid-column:2;grid-row:1}
+table.tips td:nth-child(3){grid-column:2;grid-row:2;font-size:.92rem}
+table.tips td:nth-child(4){grid-column:3;grid-row:1;text-align:right}
+table.tips td:nth-child(5){grid-column:3;grid-row:2;text-align:right;font-weight:700}
+table.tips td:nth-child(6){grid-column:2;grid-row:3;font-size:.85rem}
+th,td{padding:8px}
+.card{padding:14px;border-radius:12px}
+.grid3{gap:6px}.big{font-size:1.15rem;line-height:1.3}
+.books{grid-template-columns:1fr;gap:8px}
+.book{display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;padding:10px 12px;column-gap:10px}
+.book .btn{grid-column:2;grid-row:1/span 2;margin:0;padding:8px 14px;font-size:.9rem}
+.card.tg .btn{width:100%;text-align:center}
+footer{font-size:.8rem}
+}
 """
 
 MARKET_ORDER = [("1", "Home win"), ("X", "Draw"), ("2", "Away win"), ("O25", "Over 2.5 goals"),
@@ -69,11 +106,32 @@ def fair_odds(p):
     return f"{1 / p:.2f}" if p > 0 else "–"
 
 
+def configured(value):
+    """False for config values still holding a placeholder, so they never reach the live site."""
+    v = str(value or "")
+    return bool(v) and "REPLACE" not in v and "example.com" not in v and "XXXX" not in v
+
+
+def short(p, side):
+    return p.get(f"{side}_short") or p[side]
+
+
+FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
+           "%3Crect width='64' height='64' rx='14' fill='%23ff2e88'/%3E%3Ctext x='32' y='45' "
+           "font-family='Arial' font-weight='900' font-size='38' text-anchor='middle' "
+           "fill='%23c6ff1a'%3ES%3C/text%3E%3C/svg%3E")
+
+
 class Site:
     def __init__(self, cfg, tz, demo):
         self.cfg, self.tz, self.demo = cfg, tz, demo
         self.base = cfg["base_url"].rstrip("/")
         self.urls = []
+        self.books = [b for b in cfg["bookmakers"] if configured(b["url"])]
+        v = cfg["vip"]
+        self.vip_ready = configured(v["mpesa_till"]) and (configured(v["telegram_contact"])
+                                                          or configured(v["whatsapp_number"]))
+        self.css_version = hashlib.md5(CSS.encode()).hexdigest()[:8]  # bust phone caches on change
 
     # ---------- helpers ----------
     def local(self, utc):
@@ -96,23 +154,29 @@ class Site:
         demo = ('<div class="demo">DEMO DATA. Sample fixtures only, not real predictions. '
                 'Set FOOTBALL_DATA_API_KEY to go live.</div>') if self.demo else ""
         self.urls.append(path)
+        vip_link = '<a class="l" href="/vip/">VIP</a>' if self.vip_ready else ""
+        affiliate_note = ("<p>Some links are affiliate links: we may earn a commission if you sign up, "
+                          "at no cost to you.</p>") if self.books else ""
         return f"""<!DOCTYPE html>
 <html lang="en-KE"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{self.base}{path}"><link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="{self.base}{path}"><link rel="stylesheet" href="/style.css?v={self.css_version}">
+<link rel="icon" href="{FAVICON}"><meta name="theme-color" content="#ff4a5c">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{name}">
+<meta property="og:url" content="{self.base}{path}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 {ld}</head><body>{demo}
 <header><div class="wrap nav"><a class="brand" href="/">{brand}</a>
-<a class="l" href="/">Today's tips</a><a class="l" href="/results/">Results</a>
-<a class="l" href="/vip/">VIP</a><a class="l" href="/about/">How it works</a><span class="age">18+</span></div></header>
+<nav class="links"><a class="l" href="/">Today's tips</a><a class="l" href="/results/">Results</a>
+{vip_link}<a class="l" href="/about/">How it works</a></nav><span class="age">18+</span></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">
 <p><b>18+ only. Betting involves risk. No prediction is guaranteed.</b> Our tips are statistical estimates and they lose
 often. Our full record, wins and losses, is published on the <a href="/results/">results page</a>.
 Only bet what you can afford to lose, and only with bookmakers licensed by the
 Betting Control and Licensing Board (BCLB). <a href="/responsible-gambling/">Responsible gambling help</a>.</p>
-<p>Some links are affiliate links: we may earn a commission if you sign up, at no cost to you.</p>
+{affiliate_note}
 <p>&copy; {datetime.now().year} {name}</p></div></footer></body></html>"""
 
     def write(self, dist, path, html):
@@ -121,16 +185,20 @@ Betting Control and Licensing Board (BCLB). <a href="/responsible-gambling/">Res
         target.write_text(html)
 
     def bookmakers_block(self, heading="Bet with a BCLB-licensed bookmaker"):
+        if not self.books:
+            return ""
         items = "".join(
             f'<div class="book"><b>{e(b["name"])}</b><div class="note">{e(b["offer"])}</div>'
             f'<a class="btn" href="{e(b["url"])}" rel="sponsored nofollow noopener" target="_blank">'
-            f'Join {e(b["name"])}</a></div>' for b in self.cfg["bookmakers"])
+            f'Join {e(b["name"])}</a></div>' for b in self.books)
         return (f'<div class="card"><h2 style="margin-top:0">{e(heading)}</h2>'
                 f'<div class="books">{items}</div><p class="note">18+. T&Cs apply. '
                 f'Affiliate links: we may earn a commission.</p></div>')
 
     def telegram_block(self):
-        return (f'<div class="card"><b>Get free tips on Telegram every morning.</b> '
+        if not configured(self.cfg["telegram_channel"]):
+            return ""
+        return (f'<div class="card tg"><b>Get free tips on Telegram every morning.</b> '
                 f'<a class="btn alt" href="{e(self.cfg["telegram_channel"])}" rel="noopener" '
                 f'target="_blank">Join the free channel</a></div>')
 
@@ -144,12 +212,12 @@ Betting Control and Licensing Board (BCLB). <a href="/responsible-gambling/">Res
                 res = f'<td>{score}</td><td class="{p["outcome"]}">{p["outcome"].upper()}</td>'
             rows.append(
                 f'<tr><td class="t">{t:%H:%M}</td>'
-                f'<td><a href="/predictions/{p["slug"]}/">{e(p["home"])} vs {e(p["away"])}</a>'
+                f'<td><a href="/predictions/{p["slug"]}/">{e(short(p, "home"))} vs {e(short(p, "away"))}</a>'
                 f'<span class="comp">{e(p["comp_name"])}</span></td>'
                 f'<td class="tip">{e(p["tip"]["label"])}</td>'
                 f'<td><span class="conf">{pct(p["tip"]["prob"])}</span></td>{res}</tr>')
         head = "<th>Score</th><th>Result</th>" if show_result else ""
-        return (f'<table><tr><th>EAT</th><th>Match</th><th>Tip</th><th>Model</th>{head}</tr>'
+        return (f'<table class="tips"><tr><th>EAT</th><th>Match</th><th>Tip</th><th>Model</th>{head}</tr>'
                 f'{"".join(rows)}</table>')
 
     def by_day(self, preds):
@@ -160,7 +228,8 @@ Betting Control and Licensing Board (BCLB). <a href="/responsible-gambling/">Res
 
     # ---------- pages ----------
     def home(self, preds):
-        upcoming = [p for p in preds if p["outcome"] == "pending"]
+        now = datetime.now(timezone.utc)
+        upcoming = [p for p in preds if p["outcome"] == "pending" and self.local(p["utc"]) > now]
         w30, n30 = self.stats(preds, 30)
         wa, na = self.stats(preds)
         rate30 = f"{round(100 * w30 / n30)}%" if n30 else "–"
@@ -186,7 +255,7 @@ or loss, is recorded on our <a href="/results/">results page</a>.</p>
                            "La Liga, Serie A, Champions League and more. Transparent results.", body)
 
     def analysis(self, p):
-        h, a = p["home"], p["away"]
+        h, a = short(p, "home"), short(p, "away")
         xh, xa = p["xg"]
         pr = p["probs"]
         fav = h if pr["1"] > pr["2"] else a
@@ -327,15 +396,24 @@ guarantee a football result. Don't pay them.</p>"""
         return self.layout("/responsible-gambling/", f"Responsible Gambling | {self.cfg['site_name']}",
                            "Responsible gambling advice and help for bettors in Kenya.", body)
 
+    def not_found(self):
+        body = """<h1>Page not found</h1>
+<p class="lead">That page doesn't exist, or the match has been removed.</p>
+<p><a class="btn" href="/">See today's tips</a></p>"""
+        return self.layout("/404", f"Page not found | {self.cfg['site_name']}", "Page not found.", body)
+
     def write_all(self, dist, preds):
         (dist / "style.css").write_text(CSS.strip())
         self.write(dist, "/", self.home(preds))
         self.write(dist, "/results/", self.results(preds))
-        self.write(dist, "/vip/", self.vip(preds))
+        if self.vip_ready:  # no half-configured payment page on the live site
+            self.write(dist, "/vip/", self.vip(preds))
         self.write(dist, "/about/", self.about())
         self.write(dist, "/responsible-gambling/", self.responsible())
         for p in preds:
             self.write(dist, f"/predictions/{p['slug']}/", self.match(p))
+        (dist / "404.html").write_text(self.not_found())
+        self.urls.remove("/404")
         today = datetime.now(self.tz).date().isoformat()
         urls = "".join(f"<url><loc>{self.base}{u}</loc><lastmod>{today}</lastmod></url>" for u in self.urls)
         (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>'
