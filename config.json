@@ -4,7 +4,18 @@
   "base_url": "https://sportslot-xz63.onrender.com",
   "timezone": "Africa/Nairobi",
   "days_ahead": 2,
-  "competitions": ["PL", "ELC", "PD", "SA", "BL1", "FL1", "DED", "PPL", "CL", "BSA"],
+  "competitions": [
+    "PL",
+    "ELC",
+    "PD",
+    "SA",
+    "BL1",
+    "FL1",
+    "DED",
+    "PPL",
+    "CL",
+    "BSA"
+  ],
   "bookmakers": [
     {
       "name": "Betika",
@@ -29,5 +40,8 @@
     "telegram_contact": "https://t.me/REPLACE_WITH_YOUR_USERNAME",
     "whatsapp_number": "2547XXXXXXXX"
   },
-  "telegram_channel": "https://t.me/REPLACE_WITH_FREE_CHANNEL"
+  "telegram_channel": "https://t.me/REPLACE_WITH_FREE_CHANNEL",
+  "telegram": {
+    "auto_picks": 5
+  }
 }

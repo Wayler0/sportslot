@@ -2,9 +2,14 @@ name: Daily predictions
 
 on:
   schedule:
-    - cron: "0 4 * * *"    # 07:00 EAT: new tips for today/tomorrow
+    - cron: "0 4 * * *"    # 07:00 EAT: new tips + Telegram post
     - cron: "0 21 * * *"   # 00:00 EAT: grade finished matches
   workflow_dispatch:       # "Run workflow" button for manual runs
+    inputs:
+      post_telegram:
+        description: "Post today's top picks to Telegram"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,3 +37,14 @@ jobs:
           git add data/predictions.json dist
           git diff --cached --quiet || git commit -m "Daily predictions $(date -u +%F\ %H:%M)"
           git push
+      - name: Post picks to Telegram
+        if: github.event.schedule == '0 4 * * *' || inputs.post_telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "::warning::Telegram secrets not set, skipping post"; exit 0
+          fi
+          pip install --quiet pillow
+          python3 generator/telegram_post.py

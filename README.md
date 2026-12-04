@@ -57,3 +57,24 @@ python3 generator/post.py all          # every upcoming tip, max 8
 ```
 
 Images land in `posts/` (not committed). Run `git pull` first so you pick from the latest tips.
+
+## Telegram bot
+
+Every day at 07:00 EAT the workflow posts an image of the day's 5 most confident tips (set
+`telegram.auto_picks` in `config.json`) to your channel, with a caption linking each match's analysis.
+
+Setup (once):
+1. In Telegram, message **@BotFather** → `/newbot` → copy the bot token.
+2. Create your channel, then add the bot as an **admin** with permission to post.
+3. Chat id: `@yourchannel` for a public channel. For a private one, post any message in the channel
+   and run `python3 generator/telegram_post.py --find-chat`.
+4. Add GitHub secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. For local use, add the same two
+   lines to `.env`.
+
+Manual posting:
+```sh
+python3 generator/telegram_post.py --dry-run   # preview image + caption, sends nothing
+python3 generator/telegram_post.py             # post today's top picks now
+python3 generator/telegram_post.py 2 3 7       # post your own picks (numbers from post.py)
+```
+To post from GitHub instead: Actions → Daily predictions → Run workflow → tick "Post today's top picks".

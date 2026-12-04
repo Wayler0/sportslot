@@ -7,6 +7,7 @@ import json
 import os
 import re
 import shutil
+import unicodedata
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -22,7 +23,8 @@ DIST = ROOT / "dist"
 
 
 def slugify(text):
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    ascii_text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")  # München -> munchen
 
 
 def match_slug(m, tz):
