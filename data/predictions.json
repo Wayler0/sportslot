@@ -1,4 +1,41 @@
 {
+ "558491": {
+  "away": "Frosinone Calcio",
+  "away_short": "Frosinone",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "Udinese Calcio",
+  "home_short": "Udinese",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2074,
+   "1X": 0.396,
+   "2": 0.604,
+   "BTTS_N": 0.3201,
+   "BTTS_Y": 0.6799,
+   "O25": 0.7288,
+   "U25": 0.2712,
+   "X": 0.1886,
+   "X2": 0.7926
+  },
+  "slug": "udinese-calcio-vs-frosinone-calcio-prediction-2026-12-11",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.604
+  },
+  "utc": "2026-12-11T19:45:00Z",
+  "xg": [
+   1.37,
+   2.41
+  ]
+ },
  "558499": {
   "away": "Torino FC",
   "away_short": "Torino",
@@ -754,6 +791,43 @@
   "xg": [
    1.17,
    2.28
+  ]
+ },
+ "559602": {
+  "away": "Toulouse FC",
+  "away_short": "Toulouse",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "AJ Auxerre",
+  "home_short": "Auxerre",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3124,
+   "1X": 0.548,
+   "2": 0.452,
+   "BTTS_N": 0.3866,
+   "BTTS_Y": 0.6134,
+   "O25": 0.5968,
+   "U25": 0.4032,
+   "X": 0.2357,
+   "X2": 0.6876
+  },
+  "slug": "aj-auxerre-vs-toulouse-fc-prediction-2026-12-11",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5968
+  },
+  "utc": "2026-12-11T19:45:00Z",
+  "xg": [
+   1.38,
+   1.71
   ]
  },
  "559603": {
@@ -2321,7 +2395,10 @@
   "away_short": "Burnley",
   "comp_code": "ELC",
   "comp_name": "Championship",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "Southampton FC",
   "home_short": "Southampton",
   "likely_score": [
@@ -2329,7 +2406,7 @@
    0
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.7422,
    "1X": 0.8946,
@@ -2358,7 +2435,10 @@
   "away_short": "Portsmouth",
   "comp_code": "ELC",
   "comp_name": "Championship",
-  "ft": null,
+  "ft": [
+   0,
+   1
+  ],
   "home": "Preston North End FC",
   "home_short": "Preston NE",
   "likely_score": [
@@ -2366,7 +2446,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.3219,
    "1X": 0.6069,
@@ -2395,7 +2475,10 @@
   "away_short": "Stoke",
   "comp_code": "ELC",
   "comp_name": "Championship",
-  "ft": null,
+  "ft": [
+   2,
+   0
+  ],
   "home": "Lincoln City FC",
   "home_short": "Lincoln City",
   "likely_score": [
@@ -2403,7 +2486,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.2127,
    "1X": 0.4719,
@@ -2432,7 +2515,10 @@
   "away_short": "Bristol City",
   "comp_code": "ELC",
   "comp_name": "Championship",
-  "ft": null,
+  "ft": [
+   3,
+   0
+  ],
   "home": "Derby County FC",
   "home_short": "Derby County",
   "likely_score": [
@@ -2440,7 +2526,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.3615,
    "1X": 0.6437,
@@ -2464,12 +2550,52 @@
    1.15
   ]
  },
+ "562006": {
+  "away": "Wrexham AFC",
+  "away_short": "Wrexham",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Bolton Wanderers FC",
+  "home_short": "Bolton",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3946,
+   "1X": 0.6503,
+   "2": 0.3497,
+   "BTTS_N": 0.4445,
+   "BTTS_Y": 0.5555,
+   "O25": 0.5158,
+   "U25": 0.4842,
+   "X": 0.2557,
+   "X2": 0.6054
+  },
+  "slug": "bolton-wanderers-fc-vs-wrexham-afc-prediction-2026-12-11",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5158
+  },
+  "utc": "2026-12-11T20:00:00Z",
+  "xg": [
+   1.42,
+   1.32
+  ]
+ },
  "564698": {
   "away": "Athletic Club",
   "away_short": "Athletic",
   "comp_code": "PD",
   "comp_name": "Primera Division",
-  "ft": null,
+  "ft": [
+   0,
+   5
+  ],
   "home": "Rayo Vallecano de Madrid",
   "home_short": "Rayo Vallecano",
   "likely_score": [
@@ -2477,7 +2603,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.3433,
    "1X": 0.6114,
@@ -2901,6 +3027,43 @@
    1.26
   ]
  },
+ "564783": {
+  "away": "Sevilla FC",
+  "away_short": "Sevilla FC",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Elche CF",
+  "home_short": "Elche",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3115,
+   "1X": 0.5468,
+   "2": 0.4532,
+   "BTTS_N": 0.3858,
+   "BTTS_Y": 0.6142,
+   "O25": 0.598,
+   "U25": 0.402,
+   "X": 0.2353,
+   "X2": 0.6885
+  },
+  "slug": "elche-cf-vs-sevilla-fc-prediction-2026-12-11",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.598
+  },
+  "utc": "2026-12-11T20:00:00Z",
+  "xg": [
+   1.38,
+   1.71
+  ]
+ },
  "565875": {
   "away": "Hamburger SV",
   "away_short": "HSV",
@@ -3259,6 +3422,43 @@
   "xg": [
    2.21,
    1.4
+  ]
+ },
+ "565888": {
+  "away": "FC Schalke 04",
+  "away_short": "Schalke",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "Hamburger SV",
+  "home_short": "HSV",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4947,
+   "1X": 0.7853,
+   "2": 0.2147,
+   "BTTS_N": 0.6216,
+   "BTTS_Y": 0.3784,
+   "O25": 0.3303,
+   "U25": 0.6697,
+   "X": 0.2906,
+   "X2": 0.5053
+  },
+  "slug": "hamburger-sv-vs-fc-schalke-04-prediction-2026-12-11",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6697
+  },
+  "utc": "2026-12-11T19:30:00Z",
+  "xg": [
+   1.29,
+   0.74
   ]
  },
  "567365": {
@@ -3621,12 +3821,52 @@
    1.24
   ]
  },
+ "567375": {
+  "away": "FC Arouca",
+  "away_short": "Arouca",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Acad\u00e9mico de Viseu FC",
+  "home_short": "Acad. Viseu",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-10T09:05:55Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.355,
+   "1X": 0.6559,
+   "2": 0.3441,
+   "BTTS_N": 0.581,
+   "BTTS_Y": 0.419,
+   "O25": 0.3461,
+   "U25": 0.6539,
+   "X": 0.3009,
+   "X2": 0.645
+  },
+  "slug": "academico-de-viseu-fc-vs-fc-arouca-prediction-2026-12-11",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6539
+  },
+  "utc": "2026-12-11T20:15:00Z",
+  "xg": [
+   1.05,
+   1.03
+  ]
+ },
  "575280": {
   "away": "Real Madrid CF",
   "away_short": "Real Madrid",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   2,
+   4
+  ],
   "home": "Arsenal FC",
   "home_short": "Arsenal",
   "likely_score": [
@@ -3634,7 +3874,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4509,
    "1X": 0.6708,
@@ -3663,7 +3903,10 @@
   "away_short": "Inter",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   2,
+   1
+  ],
   "home": "Borussia Dortmund",
   "home_short": "Dortmund",
   "likely_score": [
@@ -3671,7 +3914,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.427,
    "1X": 0.6777,
@@ -3700,7 +3943,10 @@
   "away_short": "Atleti",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "PSV",
   "home_short": "PSV",
   "likely_score": [
@@ -3708,7 +3954,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.2988,
    "1X": 0.5889,
@@ -3737,7 +3983,10 @@
   "away_short": "Porto",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   1,
+   2
+  ],
   "home": "Liverpool FC",
   "home_short": "Liverpool",
   "likely_score": [
@@ -3745,7 +3994,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.6559,
    "1X": 0.8241,
@@ -3774,7 +4023,10 @@
   "away_short": "Bod\u00f8/Glimt",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   4,
+   0
+  ],
   "home": "Racing Club de Lens",
   "home_short": "RC Lens",
   "likely_score": [
@@ -3782,7 +4034,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.3119,
    "1X": 0.5369,
@@ -3811,7 +4063,10 @@
   "away_short": "Fenerbah\u00e7e",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   2,
+   2
+  ],
   "home": "LASK Linz",
   "home_short": "LASK",
   "likely_score": [
@@ -3819,7 +4074,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.6126,
    "1X": 0.7969,
@@ -3848,7 +4103,10 @@
   "away_short": "Lille",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   0,
+   1
+  ],
   "home": "VfB Stuttgart",
   "home_short": "Stuttgart",
   "likely_score": [
@@ -3856,7 +4114,7 @@
    0
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.6179,
    "1X": 0.8275,
@@ -4245,7 +4503,10 @@
   "away_short": "Como 1907",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   0,
+   0
+  ],
   "home": "Real Betis Balompi\u00e9",
   "home_short": "Real Betis",
   "likely_score": [
@@ -4253,7 +4514,7 @@
    2
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.324,
    "1X": 0.5324,
@@ -4282,7 +4543,10 @@
   "away_short": "Shaktar",
   "comp_code": "CL",
   "comp_name": "UEFA Champions League",
-  "ft": null,
+  "ft": [
+   0,
+   3
+  ],
   "home": "\u0160K Slovan Bratislava",
   "home_short": "Sl. Bratislava",
   "likely_score": [
@@ -4290,7 +4554,7 @@
    1
   ],
   "made_at": "2026-12-09T17:43:55Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.147,
    "1X": 0.3845,
