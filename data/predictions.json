@@ -4,7 +4,10 @@
   "away_short": "Milan",
   "comp_code": "SA",
   "comp_name": "Serie A",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "SSC Napoli",
   "home_short": "Napoli",
   "likely_score": [
@@ -12,7 +15,7 @@
    1
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.3247,
    "1X": 0.5978,
@@ -161,7 +164,10 @@
   "away_short": "Fiorentina",
   "comp_code": "SA",
   "comp_name": "Serie A",
-  "ft": null,
+  "ft": [
+   1,
+   0
+  ],
   "home": "Parma Calcio 1913",
   "home_short": "Parma",
   "likely_score": [
@@ -169,7 +175,7 @@
    1
   ],
   "made_at": "2026-12-13T08:57:12Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.3424,
    "1X": 0.597,
@@ -285,28 +291,28 @@
    2,
    0
   ],
-  "made_at": "2026-12-13T18:55:42Z",
+  "made_at": "2026-12-14T09:13:42Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.6837,
-   "1X": 0.86,
-   "2": 0.14,
-   "BTTS_N": 0.4257,
-   "BTTS_Y": 0.5743,
-   "O25": 0.6601,
-   "U25": 0.3399,
-   "X": 0.1764,
-   "X2": 0.3163
+   "1": 0.6841,
+   "1X": 0.8601,
+   "2": 0.1399,
+   "BTTS_N": 0.425,
+   "BTTS_Y": 0.575,
+   "O25": 0.6611,
+   "U25": 0.3389,
+   "X": 0.1761,
+   "X2": 0.3159
   },
   "slug": "juventus-fc-vs-ac-monza-prediction-2026-12-14",
   "tip": {
    "code": "1",
    "label": "Home win",
-   "prob": 0.6837
+   "prob": 0.6841
   },
   "utc": "2026-12-14T19:45:00Z",
   "xg": [
-   2.4,
+   2.41,
    1.0
   ]
  },
@@ -322,24 +328,24 @@
    2,
    1
   ],
-  "made_at": "2026-12-13T18:55:42Z",
+  "made_at": "2026-12-14T09:13:42Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.5706,
-   "1X": 0.7829,
-   "2": 0.2171,
-   "BTTS_N": 0.3958,
-   "BTTS_Y": 0.6042,
-   "O25": 0.6253,
-   "U25": 0.3747,
-   "X": 0.2122,
-   "X2": 0.4294
+   "1": 0.5709,
+   "1X": 0.783,
+   "2": 0.217,
+   "BTTS_N": 0.395,
+   "BTTS_Y": 0.605,
+   "O25": 0.6264,
+   "U25": 0.3736,
+   "X": 0.212,
+   "X2": 0.4291
   },
   "slug": "atalanta-bc-vs-genoa-cfc-prediction-2026-12-14",
   "tip": {
    "code": "1",
    "label": "Home win",
-   "prob": 0.5706
+   "prob": 0.5709
   },
   "utc": "2026-12-14T17:30:00Z",
   "xg": [
@@ -792,7 +798,10 @@
   "away_short": "Cambuur",
   "comp_code": "DED",
   "comp_name": "Eredivisie",
-  "ft": null,
+  "ft": [
+   2,
+   1
+  ],
   "home": "AFC Ajax",
   "home_short": "Ajax",
   "likely_score": [
@@ -800,7 +809,7 @@
    1
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.7962,
    "1X": 0.9128,
@@ -1466,7 +1475,10 @@
   "away_short": "Marseille",
   "comp_code": "FL1",
   "comp_name": "Ligue 1",
-  "ft": null,
+  "ft": [
+   1,
+   2
+  ],
   "home": "Olympique Lyonnais",
   "home_short": "Olympique Lyon",
   "likely_score": [
@@ -1474,7 +1486,7 @@
    1
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4421,
    "1X": 0.6929,
@@ -2623,7 +2635,10 @@
   "away_short": "Man United",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   2,
+   1
+  ],
   "home": "Crystal Palace FC",
   "home_short": "Crystal Palace",
   "likely_score": [
@@ -2631,7 +2646,7 @@
    1
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4609,
    "1X": 0.6659,
@@ -2667,24 +2682,24 @@
    1,
    0
   ],
-  "made_at": "2026-12-13T18:55:42Z",
+  "made_at": "2026-12-14T09:13:42Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.441,
+   "1": 0.4409,
    "1X": 0.7511,
    "2": 0.2489,
-   "BTTS_N": 0.6348,
-   "BTTS_Y": 0.3652,
-   "O25": 0.2983,
-   "U25": 0.7017,
+   "BTTS_N": 0.6349,
+   "BTTS_Y": 0.3651,
+   "O25": 0.2982,
+   "U25": 0.7018,
    "X": 0.3101,
-   "X2": 0.559
+   "X2": 0.5591
   },
   "slug": "hull-city-afc-vs-tottenham-hotspur-fc-prediction-2026-12-14",
   "tip": {
    "code": "U25",
    "label": "Under 2.5 goals",
-   "prob": 0.7017
+   "prob": 0.7018
   },
   "utc": "2026-12-14T20:00:00Z",
   "xg": [
@@ -4864,24 +4879,24 @@
    1,
    0
   ],
-  "made_at": "2026-12-13T18:55:42Z",
+  "made_at": "2026-12-14T09:13:42Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.4636,
+   "1": 0.4629,
    "1X": 0.7902,
    "2": 0.2098,
-   "BTTS_N": 0.6935,
-   "BTTS_Y": 0.3065,
-   "O25": 0.2441,
-   "U25": 0.7559,
-   "X": 0.3265,
-   "X2": 0.5364
+   "BTTS_N": 0.6948,
+   "BTTS_Y": 0.3052,
+   "O25": 0.2426,
+   "U25": 0.7574,
+   "X": 0.3273,
+   "X2": 0.5371
   },
   "slug": "rcd-espanyol-de-barcelona-vs-rc-celta-de-vigo-prediction-2026-12-14",
   "tip": {
    "code": "U25",
    "label": "Under 2.5 goals",
-   "prob": 0.7559
+   "prob": 0.7574
   },
   "utc": "2026-12-14T20:00:00Z",
   "xg": [
@@ -4934,7 +4949,10 @@
   "away_short": "Osasuna",
   "comp_code": "PD",
   "comp_name": "Primera Division",
-  "ft": null,
+  "ft": [
+   5,
+   0
+  ],
   "home": "Real Madrid CF",
   "home_short": "Real Madrid",
   "likely_score": [
@@ -4942,7 +4960,7 @@
    0
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.8164,
    "1X": 0.9403,
@@ -5171,7 +5189,10 @@
   "away_short": "Getafe",
   "comp_code": "PD",
   "comp_name": "Primera Division",
-  "ft": null,
+  "ft": [
+   2,
+   0
+  ],
   "home": "Real Sociedad de F\u00fatbol",
   "home_short": "Real Sociedad",
   "likely_score": [
@@ -5179,7 +5200,7 @@
    0
   ],
   "made_at": "2026-12-13T08:57:12Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.641,
    "1X": 0.8535,
@@ -5648,7 +5669,10 @@
   "away_short": "Leverkusen",
   "comp_code": "BL1",
   "comp_name": "Bundesliga",
-  "ft": null,
+  "ft": [
+   0,
+   3
+  ],
   "home": "SV Werder Bremen",
   "home_short": "Bremen",
   "likely_score": [
@@ -5656,7 +5680,7 @@
    1
   ],
   "made_at": "2026-12-13T08:57:12Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4505,
    "1X": 0.6553,
@@ -6485,7 +6509,10 @@
   "away_short": "Alverca",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   2,
+   1
+  ],
   "home": "Vit\u00f3ria SC",
   "home_short": "Vit\u00f3ria SC",
   "likely_score": [
@@ -6493,7 +6520,7 @@
    1
   ],
   "made_at": "2026-12-13T08:57:12Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.3969,
    "1X": 0.6883,
@@ -6609,29 +6636,29 @@
    2,
    0
   ],
-  "made_at": "2026-12-13T18:55:42Z",
+  "made_at": "2026-12-14T09:13:42Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.7641,
-   "1X": 0.914,
-   "2": 0.086,
-   "BTTS_N": 0.5245,
-   "BTTS_Y": 0.4755,
-   "O25": 0.6307,
-   "U25": 0.3693,
-   "X": 0.1499,
-   "X2": 0.2359
+   "1": 0.7624,
+   "1X": 0.9135,
+   "2": 0.0865,
+   "BTTS_N": 0.5268,
+   "BTTS_Y": 0.4732,
+   "O25": 0.6265,
+   "U25": 0.3735,
+   "X": 0.1511,
+   "X2": 0.2376
   },
   "slug": "sport-lisboa-e-benfica-vs-sporting-clube-de-braga-prediction-2026-12-14",
   "tip": {
    "code": "1",
    "label": "Home win",
-   "prob": 0.7641
+   "prob": 0.7624
   },
   "utc": "2026-12-14T20:15:00Z",
   "xg": [
-   2.53,
-   0.73
+   2.51,
+   0.72
   ]
  },
  "567382": {
@@ -6639,7 +6666,10 @@
   "away_short": "Amadora",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   3,
+   2
+  ],
   "home": "FC Porto",
   "home_short": "Porto",
   "likely_score": [
@@ -6647,7 +6677,7 @@
    0
   ],
   "made_at": "2026-12-13T18:55:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.8598,
    "1X": 0.9559,
