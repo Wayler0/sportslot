@@ -284,7 +284,10 @@
   "away_short": "Monza",
   "comp_code": "SA",
   "comp_name": "Serie A",
-  "ft": null,
+  "ft": [
+   1,
+   2
+  ],
   "home": "Juventus FC",
   "home_short": "Juventus",
   "likely_score": [
@@ -292,7 +295,7 @@
    0
   ],
   "made_at": "2026-12-14T09:13:42Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.6841,
    "1X": 0.8601,
@@ -2678,7 +2681,10 @@
   "away_short": "Tottenham",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   2,
+   0
+  ],
   "home": "Hull City AFC",
   "home_short": "Hull City",
   "likely_score": [
@@ -2686,7 +2692,7 @@
    0
   ],
   "made_at": "2026-12-14T09:13:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4409,
    "1X": 0.7511,
@@ -4875,7 +4881,10 @@
   "away_short": "Celta",
   "comp_code": "PD",
   "comp_name": "Primera Division",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "RCD Espanyol de Barcelona",
   "home_short": "Espanyol",
   "likely_score": [
@@ -4883,7 +4892,7 @@
    0
   ],
   "made_at": "2026-12-14T09:13:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.4629,
    "1X": 0.7902,
@@ -6632,7 +6641,10 @@
   "away_short": "Braga",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   3,
+   2
+  ],
   "home": "Sport Lisboa e Benfica",
   "home_short": "SL Benfica",
   "likely_score": [
@@ -6640,7 +6652,7 @@
    0
   ],
   "made_at": "2026-12-14T09:13:42Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.7624,
    "1X": 0.9135,
