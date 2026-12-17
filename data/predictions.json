@@ -1,4 +1,78 @@
 {
+ "558482": {
+  "away": "SS Lazio",
+  "away_short": "Lazio",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "Frosinone Calcio",
+  "home_short": "Frosinone",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-17T01:39:26Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3113,
+   "1X": 0.5254,
+   "2": 0.4746,
+   "BTTS_N": 0.3054,
+   "BTTS_Y": 0.6946,
+   "O25": 0.7032,
+   "U25": 0.2968,
+   "X": 0.2141,
+   "X2": 0.6887
+  },
+  "slug": "frosinone-calcio-vs-ss-lazio-prediction-2026-12-18",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.7032
+  },
+  "utc": "2026-12-18T17:30:00Z",
+  "xg": [
+   1.61,
+   2.02
+  ]
+ },
+ "558486": {
+  "away": "FC Internazionale Milano",
+  "away_short": "Inter",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "US Lecce",
+  "home_short": "Lecce",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-17T01:39:26Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1561,
+   "1X": 0.3234,
+   "2": 0.6766,
+   "BTTS_N": 0.3418,
+   "BTTS_Y": 0.6582,
+   "O25": 0.7443,
+   "U25": 0.2557,
+   "X": 0.1673,
+   "X2": 0.8439
+  },
+  "slug": "us-lecce-vs-fc-internazionale-milano-prediction-2026-12-18",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6766
+  },
+  "utc": "2026-12-18T19:45:00Z",
+  "xg": [
+   1.23,
+   2.65
+  ]
+ },
  "558489": {
   "away": "AC Milan",
   "away_short": "Milan",
@@ -797,6 +871,43 @@
   "xg": [
    2.18,
    0.71
+  ]
+ },
+ "558794": {
+  "away": "Willem II Tilburg",
+  "away_short": "Willem II",
+  "comp_code": "DED",
+  "comp_name": "Eredivisie",
+  "ft": null,
+  "home": "Telstar 1963",
+  "home_short": "Telstar",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-17T01:39:26Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6525,
+   "1X": 0.8446,
+   "2": 0.1554,
+   "BTTS_N": 0.4438,
+   "BTTS_Y": 0.5562,
+   "O25": 0.6177,
+   "U25": 0.3823,
+   "X": 0.1921,
+   "X2": 0.3475
+  },
+  "slug": "telstar-1963-vs-willem-ii-tilburg-prediction-2026-12-18",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6525
+  },
+  "utc": "2026-12-18T19:00:00Z",
+  "xg": [
+   2.21,
+   0.98
   ]
  },
  "558801": {
@@ -4436,6 +4547,43 @@
    1.98
   ]
  },
+ "562021": {
+  "away": "Sheffield United FC",
+  "away_short": "Sheffield Utd",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "West Bromwich Albion FC",
+  "home_short": "West Brom",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-17T01:39:26Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4877,
+   "1X": 0.7542,
+   "2": 0.2458,
+   "BTTS_N": 0.5333,
+   "BTTS_Y": 0.4667,
+   "O25": 0.4274,
+   "U25": 0.5726,
+   "X": 0.2665,
+   "X2": 0.5123
+  },
+  "slug": "west-bromwich-albion-fc-vs-sheffield-united-fc-prediction-2026-12-18",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5726
+  },
+  "utc": "2026-12-18T20:00:00Z",
+  "xg": [
+   1.45,
+   0.94
+  ]
+ },
  "564698": {
   "away": "Athletic Club",
   "away_short": "Athletic",
@@ -5994,6 +6142,43 @@
   "xg": [
    1.77,
    2.06
+  ]
+ },
+ "565894": {
+  "away": "SV Werder Bremen",
+  "away_short": "Bremen",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "FC Bayern M\u00fcnchen",
+  "home_short": "Bayern",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-17T01:39:26Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7225,
+   "1X": 0.8778,
+   "2": 0.1222,
+   "BTTS_N": 0.3942,
+   "BTTS_Y": 0.6058,
+   "O25": 0.7227,
+   "U25": 0.2773,
+   "X": 0.1552,
+   "X2": 0.2775
+  },
+  "slug": "fc-bayern-munchen-vs-sv-werder-bremen-prediction-2026-12-18",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7225
+  },
+  "utc": "2026-12-18T19:30:00Z",
+  "xg": [
+   2.7,
+   1.05
   ]
  },
  "567365": {
