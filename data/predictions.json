@@ -1,4 +1,115 @@
 {
+ "558479": {
+  "away": "Como 1907",
+  "away_short": "Como 1907",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "AC Milan",
+  "home_short": "Milan",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4767,
+   "1X": 0.7416,
+   "2": 0.2584,
+   "BTTS_N": 0.5182,
+   "BTTS_Y": 0.4818,
+   "O25": 0.4415,
+   "U25": 0.5585,
+   "X": 0.2649,
+   "X2": 0.5233
+  },
+  "slug": "ac-milan-vs-como-1907-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5585
+  },
+  "utc": "2026-12-19T17:00:00Z",
+  "xg": [
+   1.45,
+   0.99
+  ]
+ },
+ "558480": {
+  "away": "Parma Calcio 1913",
+  "away_short": "Parma",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "US Sassuolo Calcio",
+  "home_short": "Sassuolo",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5128,
+   "1X": 0.7627,
+   "2": 0.2373,
+   "BTTS_N": 0.4944,
+   "BTTS_Y": 0.5056,
+   "O25": 0.4827,
+   "U25": 0.5173,
+   "X": 0.2499,
+   "X2": 0.4872
+  },
+  "slug": "us-sassuolo-calcio-vs-parma-calcio-1913-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5128
+  },
+  "utc": "2026-12-19T14:00:00Z",
+  "xg": [
+   1.6,
+   1.0
+  ]
+ },
+ "558481": {
+  "away": "Juventus FC",
+  "away_short": "Juventus",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "AS Roma",
+  "home_short": "Roma",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6819,
+   "1X": 0.8646,
+   "2": 0.1354,
+   "BTTS_N": 0.4636,
+   "BTTS_Y": 0.5364,
+   "O25": 0.6178,
+   "U25": 0.3822,
+   "X": 0.1827,
+   "X2": 0.3181
+  },
+  "slug": "as-roma-vs-juventus-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6819
+  },
+  "utc": "2026-12-19T19:45:00Z",
+  "xg": [
+   2.28,
+   0.91
+  ]
+ },
  "558482": {
   "away": "SS Lazio",
   "away_short": "Lazio",
@@ -11,7 +122,7 @@
    1,
    2
   ],
-  "made_at": "2026-12-17T23:58:38Z",
+  "made_at": "2026-12-18T10:25:42Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3113,
@@ -48,7 +159,7 @@
    1,
    2
   ],
-  "made_at": "2026-12-17T23:58:38Z",
+  "made_at": "2026-12-18T10:25:42Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1561,
@@ -873,6 +984,43 @@
    0.71
   ]
  },
+ "558793": {
+  "away": "Sparta Rotterdam",
+  "away_short": "Sparta",
+  "comp_code": "DED",
+  "comp_name": "Eredivisie",
+  "ft": null,
+  "home": "Fortuna Sittard",
+  "home_short": "Sittard",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6206,
+   "1X": 0.8169,
+   "2": 0.1831,
+   "BTTS_N": 0.3969,
+   "BTTS_Y": 0.6031,
+   "O25": 0.6502,
+   "U25": 0.3498,
+   "X": 0.1964,
+   "X2": 0.3794
+  },
+  "slug": "fortuna-sittard-vs-sparta-rotterdam-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6206
+  },
+  "utc": "2026-12-19T17:45:00Z",
+  "xg": [
+   2.22,
+   1.13
+  ]
+ },
  "558794": {
   "away": "Willem II Tilburg",
   "away_short": "Willem II",
@@ -885,7 +1033,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-17T23:58:38Z",
+  "made_at": "2026-12-18T10:25:42Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6525,
@@ -908,6 +1056,80 @@
   "xg": [
    2.21,
    0.98
+  ]
+ },
+ "558799": {
+  "away": "SC Heerenveen",
+  "away_short": "Heerenveen",
+  "comp_code": "DED",
+  "comp_name": "Eredivisie",
+  "ft": null,
+  "home": "FC Utrecht",
+  "home_short": "Utrecht",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2066,
+   "1X": 0.3916,
+   "2": 0.6084,
+   "BTTS_N": 0.3069,
+   "BTTS_Y": 0.6931,
+   "O25": 0.7457,
+   "U25": 0.2543,
+   "X": 0.185,
+   "X2": 0.7934
+  },
+  "slug": "fc-utrecht-vs-sc-heerenveen-prediction-2026-12-19",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6084
+  },
+  "utc": "2026-12-19T20:00:00Z",
+  "xg": [
+   1.41,
+   2.48
+  ]
+ },
+ "558800": {
+  "away": "AZ",
+  "away_short": "AZ",
+  "comp_code": "DED",
+  "comp_name": "Eredivisie",
+  "ft": null,
+  "home": "SBV Excelsior",
+  "home_short": "Excelsior",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2851,
+   "1X": 0.5166,
+   "2": 0.4834,
+   "BTTS_N": 0.3891,
+   "BTTS_Y": 0.6109,
+   "O25": 0.601,
+   "U25": 0.399,
+   "X": 0.2315,
+   "X2": 0.7149
+  },
+  "slug": "sbv-excelsior-vs-az-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.601
+  },
+  "utc": "2026-12-19T15:30:00Z",
+  "xg": [
+   1.32,
+   1.79
   ]
  },
  "558801": {
@@ -3107,6 +3329,191 @@
    1.43
   ]
  },
+ "560692": {
+  "away": "Fulham FC",
+  "away_short": "Fulham",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Leeds United FC",
+  "home_short": "Leeds United",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.577,
+   "1X": 0.8482,
+   "2": 0.1518,
+   "BTTS_N": 0.6642,
+   "BTTS_Y": 0.3358,
+   "O25": 0.3258,
+   "U25": 0.6742,
+   "X": 0.2711,
+   "X2": 0.423
+  },
+  "slug": "leeds-united-fc-vs-fulham-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.577
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.43,
+   0.58
+  ]
+ },
+ "560695": {
+  "away": "Newcastle United FC",
+  "away_short": "Newcastle",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Brentford FC",
+  "home_short": "Brentford",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6467,
+   "1X": 0.8542,
+   "2": 0.1458,
+   "BTTS_N": 0.5203,
+   "BTTS_Y": 0.4797,
+   "O25": 0.5286,
+   "U25": 0.4714,
+   "X": 0.2075,
+   "X2": 0.3533
+  },
+  "slug": "brentford-fc-vs-newcastle-united-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6467
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   1.98,
+   0.81
+  ]
+ },
+ "560696": {
+  "away": "Hull City AFC",
+  "away_short": "Hull City",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Manchester City FC",
+  "home_short": "Man City",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4743,
+   "1X": 0.7242,
+   "2": 0.2758,
+   "BTTS_N": 0.4587,
+   "BTTS_Y": 0.5413,
+   "O25": 0.5125,
+   "U25": 0.4875,
+   "X": 0.2498,
+   "X2": 0.5257
+  },
+  "slug": "manchester-city-fc-vs-hull-city-afc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5125
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.58,
+   1.14
+  ]
+ },
+ "560698": {
+  "away": "Coventry City FC",
+  "away_short": "Coventry City",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "AFC Bournemouth",
+  "home_short": "Bournemouth",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6896,
+   "1X": 0.8657,
+   "2": 0.1343,
+   "BTTS_N": 0.4416,
+   "BTTS_Y": 0.5584,
+   "O25": 0.6475,
+   "U25": 0.3525,
+   "X": 0.1761,
+   "X2": 0.3104
+  },
+  "slug": "afc-bournemouth-vs-coventry-city-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6896
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   2.38,
+   0.96
+  ]
+ },
+ "560700": {
+  "away": "Tottenham Hotspur FC",
+  "away_short": "Tottenham",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Liverpool FC",
+  "home_short": "Liverpool",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4812,
+   "1X": 0.7802,
+   "2": 0.2198,
+   "BTTS_N": 0.6343,
+   "BTTS_Y": 0.3657,
+   "O25": 0.3115,
+   "U25": 0.6885,
+   "X": 0.299,
+   "X2": 0.5188
+  },
+  "slug": "liverpool-fc-vs-tottenham-hotspur-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6885
+  },
+  "utc": "2026-12-19T17:30:00Z",
+  "xg": [
+   1.23,
+   0.73
+  ]
+ },
  "561977": {
   "away": "Swansea City AFC",
   "away_short": "Swansea",
@@ -4547,6 +4954,302 @@
    1.98
   ]
  },
+ "562013": {
+  "away": "Portsmouth FC",
+  "away_short": "Portsmouth",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Middlesbrough FC",
+  "home_short": "Middlesbrough",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5879,
+   "1X": 0.8256,
+   "2": 0.1744,
+   "BTTS_N": 0.5484,
+   "BTTS_Y": 0.4516,
+   "O25": 0.4578,
+   "U25": 0.5422,
+   "X": 0.2377,
+   "X2": 0.4121
+  },
+  "slug": "middlesbrough-fc-vs-portsmouth-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5879
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.7,
+   0.8
+  ]
+ },
+ "562014": {
+  "away": "Cardiff City FC",
+  "away_short": "Cardiff",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Bristol City FC",
+  "home_short": "Bristol City",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3239,
+   "1X": 0.5564,
+   "2": 0.4436,
+   "BTTS_N": 0.3693,
+   "BTTS_Y": 0.6307,
+   "O25": 0.6172,
+   "U25": 0.3828,
+   "X": 0.2325,
+   "X2": 0.6761
+  },
+  "slug": "bristol-city-fc-vs-cardiff-city-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6172
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   1.45,
+   1.73
+  ]
+ },
+ "562015": {
+  "away": "Wolverhampton Wanderers FC",
+  "away_short": "Wolverhampton",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Norwich City FC",
+  "home_short": "Norwich",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3936,
+   "1X": 0.6289,
+   "2": 0.3711,
+   "BTTS_N": 0.3673,
+   "BTTS_Y": 0.6327,
+   "O25": 0.6147,
+   "U25": 0.3853,
+   "X": 0.2353,
+   "X2": 0.6064
+  },
+  "slug": "norwich-city-fc-vs-wolverhampton-wanderers-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6147
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.61,
+   1.56
+  ]
+ },
+ "562016": {
+  "away": "Charlton Athletic FC",
+  "away_short": "Charlton",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Millwall FC",
+  "home_short": "Millwall",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5072,
+   "1X": 0.7561,
+   "2": 0.2439,
+   "BTTS_N": 0.4845,
+   "BTTS_Y": 0.5155,
+   "O25": 0.4922,
+   "U25": 0.5078,
+   "X": 0.2489,
+   "X2": 0.4928
+  },
+  "slug": "millwall-fc-vs-charlton-athletic-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5072
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   1.61,
+   1.03
+  ]
+ },
+ "562017": {
+  "away": "Stoke City FC",
+  "away_short": "Stoke",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Burnley FC",
+  "home_short": "Burnley",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2868,
+   "1X": 0.54,
+   "2": 0.46,
+   "BTTS_N": 0.4617,
+   "BTTS_Y": 0.5383,
+   "O25": 0.505,
+   "U25": 0.495,
+   "X": 0.2532,
+   "X2": 0.7132
+  },
+  "slug": "burnley-fc-vs-stoke-city-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.505
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.16,
+   1.54
+  ]
+ },
+ "562018": {
+  "away": "Lincoln City FC",
+  "away_short": "Lincoln City",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Derby County FC",
+  "home_short": "Derby County",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4258,
+   "1X": 0.7007,
+   "2": 0.2993,
+   "BTTS_N": 0.5206,
+   "BTTS_Y": 0.4794,
+   "O25": 0.4257,
+   "U25": 0.5743,
+   "X": 0.2749,
+   "X2": 0.5742
+  },
+  "slug": "derby-county-fc-vs-lincoln-city-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5743
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.32,
+   1.06
+  ]
+ },
+ "562019": {
+  "away": "Queens Park Rangers FC",
+  "away_short": "QPR",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Wrexham AFC",
+  "home_short": "Wrexham",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.39,
+   "1X": 0.6883,
+   "2": 0.3117,
+   "BTTS_N": 0.5792,
+   "BTTS_Y": 0.4208,
+   "O25": 0.3507,
+   "U25": 0.6493,
+   "X": 0.2983,
+   "X2": 0.61
+  },
+  "slug": "wrexham-afc-vs-queens-park-rangers-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6493
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   1.13,
+   0.97
+  ]
+ },
+ "562020": {
+  "away": "Blackburn Rovers FC",
+  "away_short": "Blackburn",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Southampton FC",
+  "home_short": "Southampton",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6132,
+   "1X": 0.8205,
+   "2": 0.1795,
+   "BTTS_N": 0.4442,
+   "BTTS_Y": 0.5558,
+   "O25": 0.5919,
+   "U25": 0.4081,
+   "X": 0.2073,
+   "X2": 0.3868
+  },
+  "slug": "southampton-fc-vs-blackburn-rovers-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6132
+  },
+  "utc": "2026-12-19T15:00:00Z",
+  "xg": [
+   2.05,
+   1.02
+  ]
+ },
  "562021": {
   "away": "Sheffield United FC",
   "away_short": "Sheffield Utd",
@@ -4559,7 +5262,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-17T23:58:38Z",
+  "made_at": "2026-12-18T10:25:42Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4877,
@@ -4582,6 +5285,117 @@
   "xg": [
    1.45,
    0.94
+  ]
+ },
+ "562022": {
+  "away": "West Ham United FC",
+  "away_short": "West Ham",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Birmingham City FC",
+  "home_short": "Birmingham",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4958,
+   "1X": 0.7206,
+   "2": 0.2794,
+   "BTTS_N": 0.3694,
+   "BTTS_Y": 0.6306,
+   "O25": 0.6289,
+   "U25": 0.3711,
+   "X": 0.2248,
+   "X2": 0.5042
+  },
+  "slug": "birmingham-city-fc-vs-west-ham-united-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6289
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   1.88,
+   1.36
+  ]
+ },
+ "562023": {
+  "away": "Preston North End FC",
+  "away_short": "Preston NE",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Swansea City AFC",
+  "home_short": "Swansea",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6928,
+   "1X": 0.8758,
+   "2": 0.1242,
+   "BTTS_N": 0.4993,
+   "BTTS_Y": 0.5007,
+   "O25": 0.5882,
+   "U25": 0.4118,
+   "X": 0.183,
+   "X2": 0.3072
+  },
+  "slug": "swansea-city-afc-vs-preston-north-end-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6928
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   2.23,
+   0.82
+  ]
+ },
+ "562024": {
+  "away": "Bolton Wanderers FC",
+  "away_short": "Bolton",
+  "comp_code": "ELC",
+  "comp_name": "Championship",
+  "ft": null,
+  "home": "Watford FC",
+  "home_short": "Watford",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3383,
+   "1X": 0.5862,
+   "2": 0.4138,
+   "BTTS_N": 0.4199,
+   "BTTS_Y": 0.5801,
+   "O25": 0.5488,
+   "U25": 0.4512,
+   "X": 0.2479,
+   "X2": 0.6617
+  },
+  "slug": "watford-fc-vs-bolton-wanderers-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5488
+  },
+  "utc": "2026-12-19T12:30:00Z",
+  "xg": [
+   1.35,
+   1.52
   ]
  },
  "564698": {
@@ -5424,6 +6238,154 @@
    0.7
   ]
  },
+ "564791": {
+  "away": "RCD Espanyol de Barcelona",
+  "away_short": "Espanyol",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Valencia CF",
+  "home_short": "Valencia",
+  "likely_score": [
+   0,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3256,
+   "1X": 0.6546,
+   "2": 0.3454,
+   "BTTS_N": 0.6483,
+   "BTTS_Y": 0.3517,
+   "O25": 0.2691,
+   "U25": 0.7309,
+   "X": 0.3289,
+   "X2": 0.6744
+  },
+  "slug": "valencia-cf-vs-rcd-espanyol-de-barcelona-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.7309
+  },
+  "utc": "2026-12-19T15:15:00Z",
+  "xg": [
+   0.88,
+   0.92
+  ]
+ },
+ "564792": {
+  "away": "Villarreal CF",
+  "away_short": "Villarreal",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "CA Osasuna",
+  "home_short": "Osasuna",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.253,
+   "1X": 0.5041,
+   "2": 0.4959,
+   "BTTS_N": 0.482,
+   "BTTS_Y": 0.518,
+   "O25": 0.491,
+   "U25": 0.509,
+   "X": 0.2511,
+   "X2": 0.747
+  },
+  "slug": "ca-osasuna-vs-villarreal-cf-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.509
+  },
+  "utc": "2026-12-19T17:30:00Z",
+  "xg": [
+   1.06,
+   1.58
+  ]
+ },
+ "564793": {
+  "away": "Real Sociedad de F\u00fatbol",
+  "away_short": "Real Sociedad",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "FC Barcelona",
+  "home_short": "Bar\u00e7a",
+  "likely_score": [
+   5,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.9378,
+   "1X": 0.978,
+   "2": 0.022,
+   "BTTS_N": 0.363,
+   "BTTS_Y": 0.637,
+   "O25": 0.9451,
+   "U25": 0.0549,
+   "X": 0.0402,
+   "X2": 0.0622
+  },
+  "slug": "fc-barcelona-vs-real-sociedad-de-futbol-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.9378
+  },
+  "utc": "2026-12-19T20:00:00Z",
+  "xg": [
+   5.27,
+   1.02
+  ]
+ },
+ "564797": {
+  "away": "Real Racing Club de Santander",
+  "away_short": "Santander",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Sevilla FC",
+  "home_short": "Sevilla FC",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6879,
+   "1X": 0.8492,
+   "2": 0.1508,
+   "BTTS_N": 0.3299,
+   "BTTS_Y": 0.6701,
+   "O25": 0.7635,
+   "U25": 0.2365,
+   "X": 0.1613,
+   "X2": 0.3121
+  },
+  "slug": "sevilla-fc-vs-real-racing-club-de-santander-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6879
+  },
+  "utc": "2026-12-19T13:00:00Z",
+  "xg": [
+   2.76,
+   1.26
+  ]
+ },
  "565875": {
   "away": "Hamburger SV",
   "away_short": "HSV",
@@ -6156,7 +7118,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-17T23:58:38Z",
+  "made_at": "2026-12-18T10:25:42Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7225,
@@ -6179,6 +7141,191 @@
   "xg": [
    2.7,
    1.05
+  ]
+ },
+ "565895": {
+  "away": "Hamburger SV",
+  "away_short": "HSV",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "SV 07 Elversberg",
+  "home_short": "Elversberg",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7027,
+   "1X": 0.8639,
+   "2": 0.1361,
+   "BTTS_N": 0.3738,
+   "BTTS_Y": 0.6262,
+   "O25": 0.7285,
+   "U25": 0.2715,
+   "X": 0.1612,
+   "X2": 0.2973
+  },
+  "slug": "sv-07-elversberg-vs-hamburger-sv-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7027
+  },
+  "utc": "2026-12-19T14:30:00Z",
+  "xg": [
+   2.67,
+   1.12
+  ]
+ },
+ "565896": {
+  "away": "Eintracht Frankfurt",
+  "away_short": "Frankfurt",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "Bayer 04 Leverkusen",
+  "home_short": "Leverkusen",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7098,
+   "1X": 0.8618,
+   "2": 0.1382,
+   "BTTS_N": 0.3248,
+   "BTTS_Y": 0.6752,
+   "O25": 0.7823,
+   "U25": 0.2177,
+   "X": 0.1521,
+   "X2": 0.2902
+  },
+  "slug": "bayer-04-leverkusen-vs-eintracht-frankfurt-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7098
+  },
+  "utc": "2026-12-19T14:30:00Z",
+  "xg": [
+   2.89,
+   1.25
+  ]
+ },
+ "565898": {
+  "away": "Borussia Dortmund",
+  "away_short": "Dortmund",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "RB Leipzig",
+  "home_short": "RB Leipzig",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.428,
+   "1X": 0.6595,
+   "2": 0.3405,
+   "BTTS_N": 0.3592,
+   "BTTS_Y": 0.6408,
+   "O25": 0.6278,
+   "U25": 0.3722,
+   "X": 0.2315,
+   "X2": 0.572
+  },
+  "slug": "rb-leipzig-vs-borussia-dortmund-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6278
+  },
+  "utc": "2026-12-19T17:30:00Z",
+  "xg": [
+   1.72,
+   1.52
+  ]
+ },
+ "565899": {
+  "away": "1. FC K\u00f6ln",
+  "away_short": "1. FC K\u00f6ln",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "1. FSV Mainz 05",
+  "home_short": "Mainz",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4315,
+   "1X": 0.6567,
+   "2": 0.3433,
+   "BTTS_N": 0.334,
+   "BTTS_Y": 0.666,
+   "O25": 0.6604,
+   "U25": 0.3396,
+   "X": 0.2252,
+   "X2": 0.5685
+  },
+  "slug": "1-fsv-mainz-05-vs-1-fc-koln-prediction-2026-12-19",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6604
+  },
+  "utc": "2026-12-19T14:30:00Z",
+  "xg": [
+   1.81,
+   1.59
+  ]
+ },
+ "565901": {
+  "away": "SC Paderborn 07",
+  "away_short": "SC Paderborn",
+  "comp_code": "BL1",
+  "comp_name": "Bundesliga",
+  "ft": null,
+  "home": "FC Augsburg",
+  "home_short": "Augsburg",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6301,
+   "1X": 0.8139,
+   "2": 0.1861,
+   "BTTS_N": 0.3413,
+   "BTTS_Y": 0.6587,
+   "O25": 0.7181,
+   "U25": 0.2819,
+   "X": 0.1839,
+   "X2": 0.3699
+  },
+  "slug": "fc-augsburg-vs-sc-paderborn-07-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6301
+  },
+  "utc": "2026-12-19T14:30:00Z",
+  "xg": [
+   2.44,
+   1.28
   ]
  },
  "567365": {
@@ -6899,6 +8046,80 @@
   "xg": [
    3.16,
    0.63
+  ]
+ },
+ "567388": {
+  "away": "Gil Vicente FC",
+  "away_short": "Gil Vicente",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "FC Alverca",
+  "home_short": "Alverca",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4547,
+   "1X": 0.7348,
+   "2": 0.2652,
+   "BTTS_N": 0.5545,
+   "BTTS_Y": 0.4455,
+   "O25": 0.3923,
+   "U25": 0.6077,
+   "X": 0.2801,
+   "X2": 0.5453
+  },
+  "slug": "fc-alverca-vs-gil-vicente-fc-prediction-2026-12-19",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6077
+  },
+  "utc": "2026-12-19T18:00:00Z",
+  "xg": [
+   1.32,
+   0.94
+  ]
+ },
+ "567391": {
+  "away": "Casa Pia AC",
+  "away_short": "Casa Pia",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "FC Arouca",
+  "home_short": "Arouca",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-18T10:25:42Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6686,
+   "1X": 0.902,
+   "2": 0.098,
+   "BTTS_N": 0.7063,
+   "BTTS_Y": 0.2937,
+   "O25": 0.3486,
+   "U25": 0.6514,
+   "X": 0.2334,
+   "X2": 0.3314
+  },
+  "slug": "fc-arouca-vs-casa-pia-ac-prediction-2026-12-19",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6686
+  },
+  "utc": "2026-12-19T20:30:00Z",
+  "xg": [
+   1.64,
+   0.45
   ]
  },
  "575280": {
