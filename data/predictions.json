@@ -171,7 +171,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4258,
@@ -208,7 +208,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3227,
@@ -245,7 +245,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.527,
@@ -322,7 +322,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5427,
@@ -359,7 +359,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2967,
@@ -1196,7 +1196,7 @@
    2,
    2
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.508,
@@ -1313,7 +1313,7 @@
    3,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.8775,
@@ -1350,7 +1350,7 @@
    1,
    2
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1693,
@@ -1387,7 +1387,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4157,
@@ -1424,7 +1424,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6143,
@@ -3778,7 +3778,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.829,
@@ -3815,7 +3815,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4221,
@@ -3932,7 +3932,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4713,
@@ -4009,7 +4009,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7904,
@@ -4072,6 +4072,43 @@
   "xg": [
    1.23,
    0.73
+  ]
+ },
+ "560701": {
+  "away": "Aston Villa FC",
+  "away_short": "Aston Villa",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Chelsea FC",
+  "home_short": "Chelsea",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2026-12-20T09:59:09Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5015,
+   "1X": 0.698,
+   "2": 0.302,
+   "BTTS_N": 0.2415,
+   "BTTS_Y": 0.7585,
+   "O25": 0.7863,
+   "U25": 0.2137,
+   "X": 0.1965,
+   "X2": 0.4985
+  },
+  "slug": "chelsea-fc-vs-aston-villa-fc-prediction-2026-12-21",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5015
+  },
+  "utc": "2026-12-21T20:00:00Z",
+  "xg": [
+   2.35,
+   1.82
   ]
  },
  "561977": {
@@ -6834,6 +6871,43 @@
    0.7
   ]
  },
+ "564788": {
+  "away": "Real Betis Balompi\u00e9",
+  "away_short": "Real Betis",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Athletic Club",
+  "home_short": "Athletic",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-20T09:59:09Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5316,
+   "1X": 0.7667,
+   "2": 0.2333,
+   "BTTS_N": 0.4528,
+   "BTTS_Y": 0.5472,
+   "O25": 0.54,
+   "U25": 0.46,
+   "X": 0.2351,
+   "X2": 0.4684
+  },
+  "slug": "athletic-club-vs-real-betis-balompie-prediction-2026-12-21",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5316
+  },
+  "utc": "2026-12-21T20:00:00Z",
+  "xg": [
+   1.76,
+   1.08
+  ]
+ },
  "564789": {
   "away": "Levante UD",
   "away_short": "Levante",
@@ -6846,7 +6920,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2685,
@@ -6883,7 +6957,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5927,
@@ -7040,7 +7114,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2571,
@@ -7077,7 +7151,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6408,
@@ -7114,7 +7188,7 @@
    0,
    2
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1591,
@@ -7911,7 +7985,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4344,
@@ -8068,7 +8142,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6947,
@@ -8185,7 +8259,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2611,
@@ -8970,6 +9044,43 @@
    0.63
   ]
  },
+ "567383": {
+  "away": "Sport Lisboa e Benfica",
+  "away_short": "SL Benfica",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Rio Ave FC",
+  "home_short": "Rio Ave",
+  "likely_score": [
+   0,
+   3
+  ],
+  "made_at": "2026-12-20T09:59:09Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.0682,
+   "1X": 0.1854,
+   "2": 0.8146,
+   "BTTS_N": 0.4749,
+   "BTTS_Y": 0.5251,
+   "O25": 0.7347,
+   "U25": 0.2653,
+   "X": 0.1172,
+   "X2": 0.9318
+  },
+  "slug": "rio-ave-fc-vs-sport-lisboa-e-benfica-prediction-2026-12-21",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.8146
+  },
+  "utc": "2026-12-21T18:45:00Z",
+  "xg": [
+   0.8,
+   3.03
+  ]
+ },
  "567386": {
   "away": "CS Mar\u00edtimo",
   "away_short": "Mar\u00edtimo",
@@ -8982,7 +9093,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6609,
@@ -9005,6 +9116,43 @@
   "xg": [
    2.5,
    1.18
+  ]
+ },
+ "567387": {
+  "away": "FC Porto",
+  "away_short": "Porto",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "FC Famalic\u00e3o",
+  "home_short": "Famalic\u00e3o",
+  "likely_score": [
+   0,
+   2
+  ],
+  "made_at": "2026-12-20T09:59:09Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1591,
+   "1X": 0.3624,
+   "2": 0.6376,
+   "BTTS_N": 0.4747,
+   "BTTS_Y": 0.5253,
+   "O25": 0.573,
+   "U25": 0.427,
+   "X": 0.2033,
+   "X2": 0.8409
+  },
+  "slug": "fc-famalicao-vs-fc-porto-prediction-2026-12-21",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6376
+  },
+  "utc": "2026-12-21T20:45:00Z",
+  "xg": [
+   0.92,
+   2.06
   ]
  },
  "567388": {
@@ -9059,7 +9207,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5212,
@@ -9096,7 +9244,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-19T23:37:37Z",
+  "made_at": "2026-12-20T09:59:09Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4465,
