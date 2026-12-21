@@ -4128,7 +4128,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-20T23:58:58Z",
+  "made_at": "2026-12-21T11:37:17Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5007,
@@ -6925,7 +6925,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-20T23:58:58Z",
+  "made_at": "2026-12-21T11:37:17Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5321,
@@ -9122,7 +9122,7 @@
    0,
    3
   ],
-  "made_at": "2026-12-20T23:58:58Z",
+  "made_at": "2026-12-21T11:37:17Z",
   "outcome": "pending",
   "probs": {
    "1": 0.0678,
@@ -9145,6 +9145,80 @@
   "xg": [
    0.81,
    3.04
+  ]
+ },
+ "567384": {
+  "away": "Acad\u00e9mico de Viseu FC",
+  "away_short": "Acad. Viseu",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Sporting Clube de Braga",
+  "home_short": "Braga",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-21T11:37:17Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5019,
+   "1X": 0.7554,
+   "2": 0.2446,
+   "BTTS_N": 0.4976,
+   "BTTS_Y": 0.5024,
+   "O25": 0.4747,
+   "U25": 0.5253,
+   "X": 0.2535,
+   "X2": 0.4981
+  },
+  "slug": "sporting-clube-de-braga-vs-academico-de-viseu-fc-prediction-2026-12-22",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5019
+  },
+  "utc": "2026-12-22T18:45:00Z",
+  "xg": [
+   1.56,
+   1.01
+  ]
+ },
+ "567385": {
+  "away": "GD Estoril Praia",
+  "away_short": "Estoril Praia",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Sporting Clube de Portugal",
+  "home_short": "Sporting CP",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2026-12-21T11:37:17Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.8581,
+   "1X": 0.959,
+   "2": 0.041,
+   "BTTS_N": 0.6095,
+   "BTTS_Y": 0.3905,
+   "O25": 0.6769,
+   "U25": 0.3231,
+   "X": 0.1009,
+   "X2": 0.1419
+  },
+  "slug": "sporting-clube-de-portugal-vs-gd-estoril-praia-prediction-2026-12-22",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.8581
+  },
+  "utc": "2026-12-22T20:45:00Z",
+  "xg": [
+   2.96,
+   0.53
   ]
  },
  "567386": {
@@ -9199,7 +9273,7 @@
    0,
    2
   ],
-  "made_at": "2026-12-20T23:58:58Z",
+  "made_at": "2026-12-21T11:37:17Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1587,
