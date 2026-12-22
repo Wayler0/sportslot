@@ -4121,7 +4121,10 @@
   "away_short": "Aston Villa",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   0,
+   2
+  ],
   "home": "Chelsea FC",
   "home_short": "Chelsea",
   "likely_score": [
@@ -4129,7 +4132,7 @@
    1
   ],
   "made_at": "2026-12-21T11:37:17Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.5007,
    "1X": 0.698,
@@ -6918,7 +6921,10 @@
   "away_short": "Real Betis",
   "comp_code": "PD",
   "comp_name": "Primera Division",
-  "ft": null,
+  "ft": [
+   2,
+   1
+  ],
   "home": "Athletic Club",
   "home_short": "Athletic",
   "likely_score": [
@@ -6926,7 +6932,7 @@
    1
   ],
   "made_at": "2026-12-21T11:37:17Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.5321,
    "1X": 0.7668,
@@ -9115,7 +9121,10 @@
   "away_short": "SL Benfica",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   2,
+   5
+  ],
   "home": "Rio Ave FC",
   "home_short": "Rio Ave",
   "likely_score": [
@@ -9123,7 +9132,7 @@
    3
   ],
   "made_at": "2026-12-21T11:37:17Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.0678,
    "1X": 0.1842,
@@ -9157,31 +9166,31 @@
   "home_short": "Braga",
   "likely_score": [
    1,
-   1
+   0
   ],
-  "made_at": "2026-12-21T11:37:17Z",
+  "made_at": "2026-12-22T02:27:54Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.5019,
+   "1": 0.4994,
    "1X": 0.7554,
    "2": 0.2446,
-   "BTTS_N": 0.4976,
-   "BTTS_Y": 0.5024,
-   "O25": 0.4747,
-   "U25": 0.5253,
-   "X": 0.2535,
-   "X2": 0.4981
+   "BTTS_N": 0.505,
+   "BTTS_Y": 0.495,
+   "O25": 0.4649,
+   "U25": 0.5351,
+   "X": 0.256,
+   "X2": 0.5006
   },
   "slug": "sporting-clube-de-braga-vs-academico-de-viseu-fc-prediction-2026-12-22",
   "tip": {
-   "code": "1",
-   "label": "Home win",
-   "prob": 0.5019
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5351
   },
   "utc": "2026-12-22T18:45:00Z",
   "xg": [
-   1.56,
-   1.01
+   1.54,
+   0.99
   ]
  },
  "567385": {
@@ -9196,28 +9205,28 @@
    2,
    0
   ],
-  "made_at": "2026-12-21T11:37:17Z",
+  "made_at": "2026-12-22T02:27:54Z",
   "outcome": "pending",
   "probs": {
-   "1": 0.8581,
-   "1X": 0.959,
-   "2": 0.041,
-   "BTTS_N": 0.6095,
-   "BTTS_Y": 0.3905,
-   "O25": 0.6769,
-   "U25": 0.3231,
-   "X": 0.1009,
-   "X2": 0.1419
+   "1": 0.8539,
+   "1X": 0.9579,
+   "2": 0.0421,
+   "BTTS_N": 0.6138,
+   "BTTS_Y": 0.3862,
+   "O25": 0.6663,
+   "U25": 0.3337,
+   "X": 0.104,
+   "X2": 0.1461
   },
   "slug": "sporting-clube-de-portugal-vs-gd-estoril-praia-prediction-2026-12-22",
   "tip": {
    "code": "1",
    "label": "Home win",
-   "prob": 0.8581
+   "prob": 0.8539
   },
   "utc": "2026-12-22T20:45:00Z",
   "xg": [
-   2.96,
+   2.91,
    0.53
   ]
  },
@@ -9266,7 +9275,10 @@
   "away_short": "Porto",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   3,
+   4
+  ],
   "home": "FC Famalic\u00e3o",
   "home_short": "Famalic\u00e3o",
   "likely_score": [
@@ -9274,7 +9286,7 @@
    2
   ],
   "made_at": "2026-12-21T11:37:17Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.1587,
    "1X": 0.3612,
