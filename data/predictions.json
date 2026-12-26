@@ -4168,7 +4168,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3682,
@@ -4193,6 +4193,80 @@
    1.19
   ]
  },
+ "560703": {
+  "away": "Nottingham Forest FC",
+  "away_short": "Nottingham",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Manchester United FC",
+  "home_short": "Man United",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-26T00:42:35Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3849,
+   "1X": 0.6365,
+   "2": 0.3635,
+   "BTTS_N": 0.4286,
+   "BTTS_Y": 0.5714,
+   "O25": 0.5356,
+   "U25": 0.4644,
+   "X": 0.2516,
+   "X2": 0.6151
+  },
+  "slug": "manchester-united-fc-vs-nottingham-forest-fc-prediction-2026-12-27",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5356
+  },
+  "utc": "2026-12-27T16:30:00Z",
+  "xg": [
+   1.43,
+   1.39
+  ]
+ },
+ "560704": {
+  "away": "Arsenal FC",
+  "away_short": "Arsenal",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Crystal Palace FC",
+  "home_short": "Crystal Palace",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-26T00:42:35Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1682,
+   "1X": 0.3591,
+   "2": 0.6409,
+   "BTTS_N": 0.4088,
+   "BTTS_Y": 0.5912,
+   "O25": 0.6491,
+   "U25": 0.3509,
+   "X": 0.191,
+   "X2": 0.8318
+  },
+  "slug": "crystal-palace-fc-vs-arsenal-fc-prediction-2026-12-27",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6409
+  },
+  "utc": "2026-12-27T19:00:00Z",
+  "xg": [
+   1.08,
+   2.27
+  ]
+ },
  "560705": {
   "away": "Sunderland AFC",
   "away_short": "Sunderland",
@@ -4205,7 +4279,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5217,
@@ -4230,6 +4304,43 @@
    0.83
   ]
  },
+ "560706": {
+  "away": "Chelsea FC",
+  "away_short": "Chelsea",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Coventry City FC",
+  "home_short": "Coventry City",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-26T00:42:35Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2819,
+   "1X": 0.4876,
+   "2": 0.5124,
+   "BTTS_N": 0.2942,
+   "BTTS_Y": 0.7058,
+   "O25": 0.7258,
+   "U25": 0.2742,
+   "X": 0.2057,
+   "X2": 0.7181
+  },
+  "slug": "coventry-city-fc-vs-chelsea-fc-prediction-2026-12-27",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5124
+  },
+  "utc": "2026-12-27T14:00:00Z",
+  "xg": [
+   1.59,
+   2.18
+  ]
+ },
  "560707": {
   "away": "Manchester City FC",
   "away_short": "Man City",
@@ -4242,7 +4353,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4127,
@@ -4279,7 +4390,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1471,
@@ -4316,7 +4427,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4385,
@@ -4353,7 +4464,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4237,
@@ -4390,7 +4501,7 @@
    1,
    2
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1759,
@@ -6347,7 +6458,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5736,
@@ -6384,7 +6495,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3824,
@@ -6421,7 +6532,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5596,
@@ -6458,7 +6569,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3473,
@@ -6495,7 +6606,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.563,
@@ -6532,7 +6643,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5384,
@@ -6569,7 +6680,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6917,
@@ -6606,7 +6717,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4787,
@@ -6643,7 +6754,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5601,
@@ -6680,7 +6791,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.205,
@@ -6717,7 +6828,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4667,
@@ -6754,7 +6865,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-25T11:24:02Z",
+  "made_at": "2026-12-26T00:42:35Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2696,
@@ -10177,6 +10288,43 @@
   "xg": [
    1.64,
    0.45
+  ]
+ },
+ "567395": {
+  "away": "CF Estrela da Amadora",
+  "away_short": "Amadora",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "CD Santa Clara",
+  "home_short": "Santa Clara",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-26T00:42:35Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6421,
+   "1X": 0.8493,
+   "2": 0.1507,
+   "BTTS_N": 0.5073,
+   "BTTS_Y": 0.4927,
+   "O25": 0.5396,
+   "U25": 0.4604,
+   "X": 0.2072,
+   "X2": 0.3579
+  },
+  "slug": "cd-santa-clara-vs-cf-estrela-da-amadora-prediction-2026-12-27",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6421
+  },
+  "utc": "2026-12-27T15:30:00Z",
+  "xg": [
+   1.99,
+   0.84
   ]
  },
  "575280": {
