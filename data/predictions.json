@@ -4201,7 +4201,10 @@
   "away_short": "Nottingham",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   2,
+   0
+  ],
   "home": "Manchester United FC",
   "home_short": "Man United",
   "likely_score": [
@@ -4209,7 +4212,7 @@
    1
   ],
   "made_at": "2026-12-27T11:00:03Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.3854,
    "1X": 0.6359,
@@ -4238,7 +4241,10 @@
   "away_short": "Arsenal",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "Crystal Palace FC",
   "home_short": "Crystal Palace",
   "likely_score": [
@@ -4246,7 +4252,7 @@
    2
   ],
   "made_at": "2026-12-27T11:00:03Z",
-  "outcome": "pending",
+  "outcome": "lost",
   "probs": {
    "1": 0.1674,
    "1X": 0.3569,
@@ -4315,7 +4321,10 @@
   "away_short": "Chelsea",
   "comp_code": "PL",
   "comp_name": "Premier League",
-  "ft": null,
+  "ft": [
+   1,
+   3
+  ],
   "home": "Coventry City FC",
   "home_short": "Coventry City",
   "likely_score": [
@@ -4323,7 +4332,7 @@
    2
   ],
   "made_at": "2026-12-27T11:00:03Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.2815,
    "1X": 0.486,
@@ -4559,7 +4568,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3866,
@@ -4596,7 +4605,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1997,
@@ -4633,7 +4642,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2696,
@@ -7070,7 +7079,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7059,
@@ -7107,7 +7116,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2409,
@@ -7144,7 +7153,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.476,
@@ -7181,7 +7190,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2284,
@@ -7218,7 +7227,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4604,
@@ -7255,7 +7264,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6447,
@@ -7292,7 +7301,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5139,
@@ -7329,7 +7338,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5239,
@@ -7366,7 +7375,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6417,
@@ -7403,7 +7412,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6832,
@@ -7440,7 +7449,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2341,
@@ -7477,7 +7486,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.425,
@@ -10914,7 +10923,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2675,
@@ -10951,7 +10960,7 @@
    3,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.8639,
@@ -10981,7 +10990,10 @@
   "away_short": "Amadora",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   4,
+   0
+  ],
   "home": "CD Santa Clara",
   "home_short": "Santa Clara",
   "likely_score": [
@@ -10989,7 +11001,7 @@
    0
   ],
   "made_at": "2026-12-27T11:00:03Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.6421,
    "1X": 0.8493,
@@ -11025,7 +11037,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.647,
@@ -11062,7 +11074,7 @@
    0,
    0
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3539,
@@ -11099,7 +11111,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T00:21:28Z",
+  "made_at": "2026-12-28T12:53:43Z",
   "outcome": "pending",
   "probs": {
    "1": 0.25,
