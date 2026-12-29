@@ -4556,6 +4556,154 @@
    2.17
   ]
  },
+ "560712": {
+  "away": "Arsenal FC",
+  "away_short": "Arsenal",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Fulham FC",
+  "home_short": "Fulham",
+  "likely_score": [
+   0,
+   1
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1792,
+   "1X": 0.4316,
+   "2": 0.5684,
+   "BTTS_N": 0.5787,
+   "BTTS_Y": 0.4213,
+   "O25": 0.4126,
+   "U25": 0.5874,
+   "X": 0.2524,
+   "X2": 0.8208
+  },
+  "slug": "fulham-fc-vs-arsenal-fc-prediction-2026-12-30",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5684
+  },
+  "utc": "2026-12-30T19:30:00Z",
+  "xg": [
+   0.76,
+   1.57
+  ]
+ },
+ "560713": {
+  "away": "Brentford FC",
+  "away_short": "Brentford",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Coventry City FC",
+  "home_short": "Coventry City",
+  "likely_score": [
+   0,
+   2
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1668,
+   "1X": 0.3702,
+   "2": 0.6298,
+   "BTTS_N": 0.4575,
+   "BTTS_Y": 0.5425,
+   "O25": 0.5872,
+   "U25": 0.4128,
+   "X": 0.2034,
+   "X2": 0.8332
+  },
+  "slug": "coventry-city-fc-vs-brentford-fc-prediction-2026-12-30",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6298
+  },
+  "utc": "2026-12-30T19:30:00Z",
+  "xg": [
+   0.97,
+   2.08
+  ]
+ },
+ "560714": {
+  "away": "Liverpool FC",
+  "away_short": "Liverpool",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Aston Villa FC",
+  "home_short": "Aston Villa",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4579,
+   "1X": 0.711,
+   "2": 0.289,
+   "BTTS_N": 0.46,
+   "BTTS_Y": 0.54,
+   "O25": 0.5065,
+   "U25": 0.4935,
+   "X": 0.2531,
+   "X2": 0.5421
+  },
+  "slug": "aston-villa-fc-vs-liverpool-fc-prediction-2026-12-30",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5065
+  },
+  "utc": "2026-12-30T20:15:00Z",
+  "xg": [
+   1.53,
+   1.17
+  ]
+ },
+ "560715": {
+  "away": "Nottingham Forest FC",
+  "away_short": "Nottingham",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Newcastle United FC",
+  "home_short": "Newcastle",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.566,
+   "1X": 0.8064,
+   "2": 0.1936,
+   "BTTS_N": 0.524,
+   "BTTS_Y": 0.476,
+   "O25": 0.4729,
+   "U25": 0.5271,
+   "X": 0.2404,
+   "X2": 0.434
+  },
+  "slug": "newcastle-united-fc-vs-nottingham-forest-fc-prediction-2026-12-30",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.566
+  },
+  "utc": "2026-12-30T19:30:00Z",
+  "xg": [
+   1.69,
+   0.88
+  ]
+ },
  "560716": {
   "away": "Leeds United FC",
   "away_short": "Leeds United",
@@ -4568,7 +4716,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3866,
@@ -4593,6 +4741,80 @@
    0.84
   ]
  },
+ "560717": {
+  "away": "Sunderland AFC",
+  "away_short": "Sunderland",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Manchester United FC",
+  "home_short": "Man United",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4739,
+   "1X": 0.7184,
+   "2": 0.2816,
+   "BTTS_N": 0.4368,
+   "BTTS_Y": 0.5632,
+   "O25": 0.5393,
+   "U25": 0.4607,
+   "X": 0.2445,
+   "X2": 0.5261
+  },
+  "slug": "manchester-united-fc-vs-sunderland-afc-prediction-2026-12-30",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5393
+  },
+  "utc": "2026-12-30T19:30:00Z",
+  "xg": [
+   1.63,
+   1.2
+  ]
+ },
+ "560718": {
+  "away": "Chelsea FC",
+  "away_short": "Chelsea",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Ipswich Town FC",
+  "home_short": "Ipswich Town",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2704,
+   "1X": 0.4739,
+   "2": 0.5261,
+   "BTTS_N": 0.296,
+   "BTTS_Y": 0.704,
+   "O25": 0.7275,
+   "U25": 0.2725,
+   "X": 0.2035,
+   "X2": 0.7296
+  },
+  "slug": "ipswich-town-fc-vs-chelsea-fc-prediction-2026-12-30",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5261
+  },
+  "utc": "2026-12-30T20:15:00Z",
+  "xg": [
+   1.56,
+   2.22
+  ]
+ },
  "560719": {
   "away": "Brighton & Hove Albion FC",
   "away_short": "Brighton Hove",
@@ -4605,7 +4827,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1997,
@@ -4642,7 +4864,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2696,
@@ -4665,6 +4887,43 @@
   "xg": [
    1.2,
    1.7
+  ]
+ },
+ "560721": {
+  "away": "AFC Bournemouth",
+  "away_short": "Bournemouth",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Crystal Palace FC",
+  "home_short": "Crystal Palace",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3421,
+   "1X": 0.5735,
+   "2": 0.4265,
+   "BTTS_N": 0.3583,
+   "BTTS_Y": 0.6417,
+   "O25": 0.6288,
+   "U25": 0.3712,
+   "X": 0.2314,
+   "X2": 0.6579
+  },
+  "slug": "crystal-palace-fc-vs-afc-bournemouth-prediction-2026-12-30",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6288
+  },
+  "utc": "2026-12-30T19:30:00Z",
+  "xg": [
+   1.52,
+   1.72
   ]
  },
  "561977": {
@@ -7079,7 +7338,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7059,
@@ -7116,7 +7375,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2409,
@@ -7153,7 +7412,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.476,
@@ -7190,7 +7449,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2284,
@@ -7227,7 +7486,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4604,
@@ -7264,7 +7523,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6447,
@@ -7301,7 +7560,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5139,
@@ -7338,7 +7597,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5239,
@@ -7375,7 +7634,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6417,
@@ -7412,7 +7671,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6832,
@@ -7449,7 +7708,7 @@
    0,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2341,
@@ -7486,7 +7745,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.425,
@@ -10923,7 +11182,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2675,
@@ -10953,7 +11212,10 @@
   "away_short": "CD Nacional",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   3,
+   1
+  ],
   "home": "FC Porto",
   "home_short": "Porto",
   "likely_score": [
@@ -10961,7 +11223,7 @@
    0
   ],
   "made_at": "2026-12-28T12:53:43Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.8639,
    "1X": 0.9589,
@@ -11037,7 +11299,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-28T12:53:43Z",
+  "made_at": "2026-12-29T03:18:00Z",
   "outcome": "pending",
   "probs": {
    "1": 0.647,
@@ -11067,7 +11329,10 @@
   "away_short": "Arouca",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   1,
+   1
+  ],
   "home": "Gil Vicente FC",
   "home_short": "Gil Vicente",
   "likely_score": [
@@ -11075,7 +11340,7 @@
    0
   ],
   "made_at": "2026-12-28T12:53:43Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.3539,
    "1X": 0.712,
@@ -11104,7 +11369,10 @@
   "away_short": "Braga",
   "comp_code": "PPL",
   "comp_name": "Primeira Liga",
-  "ft": null,
+  "ft": [
+   0,
+   2
+  ],
   "home": "CS Mar\u00edtimo",
   "home_short": "Mar\u00edtimo",
   "likely_score": [
@@ -11112,7 +11380,7 @@
    1
   ],
   "made_at": "2026-12-28T12:53:43Z",
-  "outcome": "pending",
+  "outcome": "won",
   "probs": {
    "1": 0.25,
    "1X": 0.488,
@@ -11134,6 +11402,43 @@
   "xg": [
    1.13,
    1.72
+  ]
+ },
+ "567400": {
+  "away": "FC Alverca",
+  "away_short": "Alverca",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "GD Estoril Praia",
+  "home_short": "Estoril Praia",
+  "likely_score": [
+   0,
+   1
+  ],
+  "made_at": "2026-12-29T03:18:00Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2229,
+   "1X": 0.4835,
+   "2": 0.5165,
+   "BTTS_N": 0.5407,
+   "BTTS_Y": 0.4593,
+   "O25": 0.43,
+   "U25": 0.57,
+   "X": 0.2606,
+   "X2": 0.7771
+  },
+  "slug": "gd-estoril-praia-vs-fc-alverca-prediction-2026-12-30",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5165
+  },
+  "utc": "2026-12-30T20:15:00Z",
+  "xg": [
+   0.89,
+   1.51
   ]
  },
  "575280": {
