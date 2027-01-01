@@ -1,4 +1,189 @@
 {
+ "558471": {
+  "away": "Frosinone Calcio",
+  "away_short": "Frosinone",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "AS Roma",
+  "home_short": "Roma",
+  "likely_score": [
+   3,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7613,
+   "1X": 0.8868,
+   "2": 0.1132,
+   "BTTS_N": 0.2795,
+   "BTTS_Y": 0.7205,
+   "O25": 0.8556,
+   "U25": 0.1444,
+   "X": 0.1255,
+   "X2": 0.2387
+  },
+  "slug": "as-roma-vs-frosinone-calcio-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7613
+  },
+  "utc": "2027-01-02T17:00:00Z",
+  "xg": [
+   3.43,
+   1.37
+  ]
+ },
+ "558473": {
+  "away": "Genoa CFC",
+  "away_short": "Genoa",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "Cagliari Calcio",
+  "home_short": "Cagliari",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.398,
+   "1X": 0.7229,
+   "2": 0.2771,
+   "BTTS_N": 0.6506,
+   "BTTS_Y": 0.3494,
+   "O25": 0.2719,
+   "U25": 0.7281,
+   "X": 0.3249,
+   "X2": 0.602
+  },
+  "slug": "cagliari-calcio-vs-genoa-cfc-prediction-2027-01-02",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.7281
+  },
+  "utc": "2027-01-02T11:30:00Z",
+  "xg": [
+   1.02,
+   0.79
+  ]
+ },
+ "558474": {
+  "away": "Venezia FC",
+  "away_short": "Venezia FC",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "Torino FC",
+  "home_short": "Torino",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6326,
+   "1X": 0.8578,
+   "2": 0.1422,
+   "BTTS_N": 0.5798,
+   "BTTS_Y": 0.4202,
+   "O25": 0.4527,
+   "U25": 0.5473,
+   "X": 0.2252,
+   "X2": 0.3674
+  },
+  "slug": "torino-fc-vs-venezia-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6326
+  },
+  "utc": "2027-01-02T14:00:00Z",
+  "xg": [
+   1.78,
+   0.7
+  ]
+ },
+ "558475": {
+  "away": "AC Milan",
+  "away_short": "Milan",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "AC Monza",
+  "home_short": "Monza",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2495,
+   "1X": 0.4675,
+   "2": 0.5325,
+   "BTTS_N": 0.3737,
+   "BTTS_Y": 0.6263,
+   "O25": 0.6357,
+   "U25": 0.3643,
+   "X": 0.2179,
+   "X2": 0.7505
+  },
+  "slug": "ac-monza-vs-ac-milan-prediction-2027-01-02",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5325
+  },
+  "utc": "2027-01-02T19:45:00Z",
+  "xg": [
+   1.3,
+   1.98
+  ]
+ },
+ "558478": {
+  "away": "SS Lazio",
+  "away_short": "Lazio",
+  "comp_code": "SA",
+  "comp_name": "Serie A",
+  "ft": null,
+  "home": "ACF Fiorentina",
+  "home_short": "Fiorentina",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1273,
+   "1X": 0.2885,
+   "2": 0.7115,
+   "BTTS_N": 0.4031,
+   "BTTS_Y": 0.5969,
+   "O25": 0.705,
+   "U25": 0.295,
+   "X": 0.1613,
+   "X2": 0.8727
+  },
+  "slug": "acf-fiorentina-vs-ss-lazio-prediction-2027-01-02",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.7115
+  },
+  "utc": "2027-01-02T14:00:00Z",
+  "xg": [
+   1.03,
+   2.61
+  ]
+ },
  "558479": {
   "away": "Como 1907",
   "away_short": "Como 1907",
@@ -2234,6 +2419,191 @@
   "xg": [
    1.17,
    2.28
+  ]
+ },
+ "559587": {
+  "away": "Olympique de Marseille",
+  "away_short": "Marseille",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "Stade Brestois 29",
+  "home_short": "Brest",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4319,
+   "1X": 0.6684,
+   "2": 0.3316,
+   "BTTS_N": 0.3811,
+   "BTTS_Y": 0.6189,
+   "O25": 0.6004,
+   "U25": 0.3996,
+   "X": 0.2365,
+   "X2": 0.5681
+  },
+  "slug": "stade-brestois-29-vs-olympique-de-marseille-prediction-2027-01-02",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.6004
+  },
+  "utc": "2027-01-02T16:00:00Z",
+  "xg": [
+   1.67,
+   1.44
+  ]
+ },
+ "559588": {
+  "away": "Stade Rennais FC 1901",
+  "away_short": "Stade Rennais",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "ES Troyes AC",
+  "home_short": "Troyes",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3051,
+   "1X": 0.516,
+   "2": 0.484,
+   "BTTS_N": 0.2968,
+   "BTTS_Y": 0.7032,
+   "O25": 0.7158,
+   "U25": 0.2842,
+   "X": 0.2109,
+   "X2": 0.6949
+  },
+  "slug": "es-troyes-ac-vs-stade-rennais-fc-1901-prediction-2027-01-02",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.7158
+  },
+  "utc": "2027-01-02T20:00:00Z",
+  "xg": [
+   1.63,
+   2.08
+  ]
+ },
+ "559589": {
+  "away": "Angers SCO",
+  "away_short": "Angers SCO",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "Toulouse FC",
+  "home_short": "Toulouse",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6958,
+   "1X": 0.8752,
+   "2": 0.1248,
+   "BTTS_N": 0.4844,
+   "BTTS_Y": 0.5156,
+   "O25": 0.6067,
+   "U25": 0.3933,
+   "X": 0.1794,
+   "X2": 0.3042
+  },
+  "slug": "toulouse-fc-vs-angers-sco-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6958
+  },
+  "utc": "2027-01-02T20:00:00Z",
+  "xg": [
+   2.28,
+   0.85
+  ]
+ },
+ "559590": {
+  "away": "OGC Nice",
+  "away_short": "Nice",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "AS Monaco FC",
+  "home_short": "Monaco",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4732,
+   "1X": 0.7192,
+   "2": 0.2808,
+   "BTTS_N": 0.4425,
+   "BTTS_Y": 0.5575,
+   "O25": 0.532,
+   "U25": 0.468,
+   "X": 0.246,
+   "X2": 0.5268
+  },
+  "slug": "as-monaco-fc-vs-ogc-nice-prediction-2027-01-02",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.532
+  },
+  "utc": "2027-01-02T20:00:00Z",
+  "xg": [
+   1.62,
+   1.19
+  ]
+ },
+ "559592": {
+  "away": "AJ Auxerre",
+  "away_short": "Auxerre",
+  "comp_code": "FL1",
+  "comp_name": "Ligue 1",
+  "ft": null,
+  "home": "FC Lorient",
+  "home_short": "Lorient",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.6262,
+   "1X": 0.8629,
+   "2": 0.1371,
+   "BTTS_N": 0.6198,
+   "BTTS_Y": 0.3802,
+   "O25": 0.4048,
+   "U25": 0.5952,
+   "X": 0.2368,
+   "X2": 0.3738
+  },
+  "slug": "fc-lorient-vs-aj-auxerre-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.6262
+  },
+  "utc": "2027-01-02T20:00:00Z",
+  "xg": [
+   1.67,
+   0.63
   ]
  },
  "559594": {
@@ -4956,6 +5326,80 @@
    1.72
   ]
  },
+ "560722": {
+  "away": "Aston Villa FC",
+  "away_short": "Aston Villa",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "AFC Bournemouth",
+  "home_short": "Bournemouth",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4458,
+   "1X": 0.683,
+   "2": 0.317,
+   "BTTS_N": 0.3898,
+   "BTTS_Y": 0.6102,
+   "O25": 0.5916,
+   "U25": 0.4084,
+   "X": 0.2372,
+   "X2": 0.5542
+  },
+  "slug": "afc-bournemouth-vs-aston-villa-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "O25",
+   "label": "Over 2.5 goals",
+   "prob": 0.5916
+  },
+  "utc": "2027-01-02T17:30:00Z",
+  "xg": [
+   1.68,
+   1.39
+  ]
+ },
+ "560723": {
+  "away": "Crystal Palace FC",
+  "away_short": "Crystal Palace",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Brentford FC",
+  "home_short": "Brentford",
+  "likely_score": [
+   3,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.8104,
+   "1X": 0.9291,
+   "2": 0.0709,
+   "BTTS_N": 0.4647,
+   "BTTS_Y": 0.5353,
+   "O25": 0.7389,
+   "U25": 0.2611,
+   "X": 0.1187,
+   "X2": 0.1896
+  },
+  "slug": "brentford-fc-vs-crystal-palace-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.8104
+  },
+  "utc": "2027-01-02T15:00:00Z",
+  "xg": [
+   3.03,
+   0.83
+  ]
+ },
  "560724": {
   "away": "Everton FC",
   "away_short": "Everton",
@@ -4968,7 +5412,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6511,
@@ -4991,6 +5435,191 @@
   "xg": [
    1.69,
    0.55
+  ]
+ },
+ "560725": {
+  "away": "Ipswich Town FC",
+  "away_short": "Ipswich Town",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Arsenal FC",
+  "home_short": "Arsenal",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.8261,
+   "1X": 0.9443,
+   "2": 0.0557,
+   "BTTS_N": 0.5685,
+   "BTTS_Y": 0.4315,
+   "O25": 0.6651,
+   "U25": 0.3349,
+   "X": 0.1182,
+   "X2": 0.1739
+  },
+  "slug": "arsenal-fc-vs-ipswich-town-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.8261
+  },
+  "utc": "2027-01-02T15:00:00Z",
+  "xg": [
+   2.81,
+   0.61
+  ]
+ },
+ "560726": {
+  "away": "Hull City AFC",
+  "away_short": "Hull City",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Sunderland AFC",
+  "home_short": "Sunderland",
+  "likely_score": [
+   0,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.3069,
+   "1X": 0.6012,
+   "2": 0.3988,
+   "BTTS_N": 0.5706,
+   "BTTS_Y": 0.4294,
+   "O25": 0.3619,
+   "U25": 0.6381,
+   "X": 0.2943,
+   "X2": 0.6931
+  },
+  "slug": "sunderland-afc-vs-hull-city-afc-prediction-2027-01-02",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.6381
+  },
+  "utc": "2027-01-02T15:00:00Z",
+  "xg": [
+   0.98,
+   1.16
+  ]
+ },
+ "560727": {
+  "away": "Coventry City FC",
+  "away_short": "Coventry City",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Liverpool FC",
+  "home_short": "Liverpool",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.7889,
+   "1X": 0.9239,
+   "2": 0.0761,
+   "BTTS_N": 0.513,
+   "BTTS_Y": 0.487,
+   "O25": 0.6699,
+   "U25": 0.3301,
+   "X": 0.135,
+   "X2": 0.2111
+  },
+  "slug": "liverpool-fc-vs-coventry-city-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.7889
+  },
+  "utc": "2027-01-02T15:00:00Z",
+  "xg": [
+   2.72,
+   0.74
+  ]
+ },
+ "560729": {
+  "away": "Fulham FC",
+  "away_short": "Fulham",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Nottingham Forest FC",
+  "home_short": "Nottingham",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5166,
+   "1X": 0.7875,
+   "2": 0.2125,
+   "BTTS_N": 0.5788,
+   "BTTS_Y": 0.4212,
+   "O25": 0.3866,
+   "U25": 0.6134,
+   "X": 0.2708,
+   "X2": 0.4834
+  },
+  "slug": "nottingham-forest-fc-vs-fulham-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5166
+  },
+  "utc": "2027-01-02T15:00:00Z",
+  "xg": [
+   1.43,
+   0.81
+  ]
+ },
+ "560730": {
+  "away": "Manchester United FC",
+  "away_short": "Man United",
+  "comp_code": "PL",
+  "comp_name": "Premier League",
+  "ft": null,
+  "home": "Brighton & Hove Albion FC",
+  "home_short": "Brighton Hove",
+  "likely_score": [
+   2,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.8392,
+   "1X": 0.9476,
+   "2": 0.0524,
+   "BTTS_N": 0.5471,
+   "BTTS_Y": 0.4529,
+   "O25": 0.7028,
+   "U25": 0.2972,
+   "X": 0.1084,
+   "X2": 0.1608
+  },
+  "slug": "brighton-hove-albion-fc-vs-manchester-united-fc-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.8392
+  },
+  "utc": "2027-01-02T12:30:00Z",
+  "xg": [
+   2.99,
+   0.65
   ]
  },
  "561977": {
@@ -7885,7 +8514,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7008,
@@ -7922,7 +8551,7 @@
    2,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.6016,
@@ -7959,7 +8588,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.2908,
@@ -7996,7 +8625,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3058,
@@ -8033,7 +8662,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3428,
@@ -8070,7 +8699,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5906,
@@ -8107,7 +8736,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.4413,
@@ -8144,7 +8773,7 @@
    2,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.7144,
@@ -8181,7 +8810,7 @@
    1,
    0
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5976,
@@ -8218,7 +8847,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.5321,
@@ -8255,7 +8884,7 @@
    1,
    1
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.3272,
@@ -8292,7 +8921,7 @@
    0,
    2
   ],
-  "made_at": "2026-12-31T11:59:52Z",
+  "made_at": "2027-01-01T01:44:11Z",
   "outcome": "pending",
   "probs": {
    "1": 0.1565,
@@ -9555,6 +10184,154 @@
   "xg": [
    2.76,
    1.26
+  ]
+ },
+ "564799": {
+  "away": "CA Osasuna",
+  "away_short": "Osasuna",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Real Sociedad de F\u00fatbol",
+  "home_short": "Real Sociedad",
+  "likely_score": [
+   2,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.5905,
+   "1X": 0.7948,
+   "2": 0.2052,
+   "BTTS_N": 0.3857,
+   "BTTS_Y": 0.6143,
+   "O25": 0.6469,
+   "U25": 0.3531,
+   "X": 0.2043,
+   "X2": 0.4095
+  },
+  "slug": "real-sociedad-de-futbol-vs-ca-osasuna-prediction-2027-01-02",
+  "tip": {
+   "code": "1",
+   "label": "Home win",
+   "prob": 0.5905
+  },
+  "utc": "2027-01-02T17:30:00Z",
+  "xg": [
+   2.14,
+   1.19
+  ]
+ },
+ "564800": {
+  "away": "Valencia CF",
+  "away_short": "Valencia",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Levante UD",
+  "home_short": "Levante",
+  "likely_score": [
+   1,
+   0
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4905,
+   "1X": 0.7526,
+   "2": 0.2474,
+   "BTTS_N": 0.5197,
+   "BTTS_Y": 0.4803,
+   "O25": 0.4443,
+   "U25": 0.5557,
+   "X": 0.2621,
+   "X2": 0.5095
+  },
+  "slug": "levante-ud-vs-valencia-cf-prediction-2027-01-02",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5557
+  },
+  "utc": "2027-01-02T15:15:00Z",
+  "xg": [
+   1.48,
+   0.97
+  ]
+ },
+ "564805": {
+  "away": "FC Barcelona",
+  "away_short": "Bar\u00e7a",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "RCD Espanyol de Barcelona",
+  "home_short": "Espanyol",
+  "likely_score": [
+   0,
+   2
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.1553,
+   "1X": 0.3504,
+   "2": 0.6496,
+   "BTTS_N": 0.455,
+   "BTTS_Y": 0.545,
+   "O25": 0.6034,
+   "U25": 0.3966,
+   "X": 0.1951,
+   "X2": 0.8447
+  },
+  "slug": "rcd-espanyol-de-barcelona-vs-fc-barcelona-prediction-2027-01-02",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.6496
+  },
+  "utc": "2027-01-02T20:00:00Z",
+  "xg": [
+   0.96,
+   2.17
+  ]
+ },
+ "564807": {
+  "away": "Club Atl\u00e9tico de Madrid",
+  "away_short": "Atleti",
+  "comp_code": "PD",
+  "comp_name": "Primera Division",
+  "ft": null,
+  "home": "Rayo Vallecano de Madrid",
+  "home_short": "Rayo Vallecano",
+  "likely_score": [
+   1,
+   2
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.2144,
+   "1X": 0.4211,
+   "2": 0.5789,
+   "BTTS_N": 0.3798,
+   "BTTS_Y": 0.6202,
+   "O25": 0.648,
+   "U25": 0.352,
+   "X": 0.2068,
+   "X2": 0.7856
+  },
+  "slug": "rayo-vallecano-de-madrid-vs-club-atletico-de-madrid-prediction-2027-01-02",
+  "tip": {
+   "code": "2",
+   "label": "Away win",
+   "prob": 0.5789
+  },
+  "utc": "2027-01-02T13:00:00Z",
+  "xg": [
+   1.22,
+   2.12
   ]
  },
  "565875": {
@@ -11995,6 +12772,43 @@
   "xg": [
    0.89,
    1.5
+  ]
+ },
+ "567409": {
+  "away": "CD Santa Clara",
+  "away_short": "Santa Clara",
+  "comp_code": "PPL",
+  "comp_name": "Primeira Liga",
+  "ft": null,
+  "home": "Sporting Clube de Portugal",
+  "home_short": "Sporting CP",
+  "likely_score": [
+   1,
+   1
+  ],
+  "made_at": "2027-01-01T01:44:11Z",
+  "outcome": "pending",
+  "probs": {
+   "1": 0.4635,
+   "1X": 0.7178,
+   "2": 0.2822,
+   "BTTS_N": 0.4685,
+   "BTTS_Y": 0.5315,
+   "O25": 0.4974,
+   "U25": 0.5026,
+   "X": 0.2544,
+   "X2": 0.5365
+  },
+  "slug": "sporting-clube-de-portugal-vs-cd-santa-clara-prediction-2027-01-02",
+  "tip": {
+   "code": "U25",
+   "label": "Under 2.5 goals",
+   "prob": 0.5026
+  },
+  "utc": "2027-01-02T20:30:00Z",
+  "xg": [
+   1.53,
+   1.14
   ]
  },
  "575280": {
